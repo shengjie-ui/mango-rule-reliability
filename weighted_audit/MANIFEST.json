@@ -1,0 +1,11 @@
+{
+  "files_sha256": {
+    "AI_labels.json": "6eb46b46ac3675e09f35f7e6bafd40eeca5feca8f2a03e515f15415ed67e9f35",
+    "README.md": "a6a10500ae70dc59379a02d04af843845c712e861d2e4730ef7c4a2d760ffed3",
+    "estimator.py": "6016b2c282fafe2a955ac7b12fca0ad8673a4fc759a5124eeae401011290a698",
+    "expected_numeric_results.json": "4c2568e367c00af9035444b7d0abfba0eea7b9b8d4141a74efe28a74b9e74da3",
+    "replay_weights.py": "aa0c7fdbd2dad33c45902a6201a61249e90f3c1f554f1354c4f649bb37b5200f",
+    "sampling_design.json": "c91653598a97d875ebd5e7ce481a207aac1c558e9191e3b67138168e0a9e55fa"
+  },
+  "original_estimator_sha256": "6016b2c282fafe2a955ac7b12fca0ad8673a4fc759a5124eeae401011290a698"
+}

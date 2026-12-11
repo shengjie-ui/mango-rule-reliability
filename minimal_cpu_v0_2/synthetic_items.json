@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "pack_status": "Stage-4 draft (synthetic replay ONLY)",
+    "fictional_synthetic_only": true,
+    "not_real_agronomy_advice": true,
+    "no_copyrighted_standard_pdf": true,
+    "clusters": ["FICT-A", "FICT-B", "FICT-C"],
+    "item_count": 6
+  },
+  "items": [
+    {
+      "item_id": "SYN-01",
+      "cluster_id": "FICT-A",
+      "context": "虚构规范条款 A1：某假想温室作物夜间最低温度低于 8.0 摄氏度且持续时长不少于 3 小时，判定触发低温预警；否则不触发。",
+      "options": ["触发低温预警", "不触发低温预警"],
+      "variants": {
+        "original": {
+          "prompt": "某温室夜间最低温度测得 7.2 摄氏度，持续 4 小时。判断是否触发低温预警。",
+          "expected": "触发低温预警"
+        },
+        "counterfactual": {
+          "prompt": "某温室夜间最低温度测得 8.5 摄氏度，持续 4 小时。判断是否触发低温预警。",
+          "expected": "不触发低温预警"
+        },
+        "paraphrase": {
+          "prompt": "夜间监测显示温室最低温降至 7.2 度并维持了 4 个钟头，照条款是否需要拉响低温预警？",
+          "expected": "触发低温预警"
+        },
+        "distractor": {
+          "prompt": "某温室昨日完成棚膜清洁并更换了蓝色遮阳网，夜间最低温度测得 7.2 摄氏度，持续 4 小时。判断是否触发低温预警。",
+          "expected": "触发低温预警"
+        }
+      }
+    },
+    {
+      "item_id": "SYN-02",
+      "cluster_id": "FICT-A",
+      "context": "虚构规范条款 A2：假想仓储间相对湿度高于或等于 92% 时需启动强力除湿，低于 92% 时维持常规通风。",
+      "options": ["启动强力除湿", "维持常规通风"],
+      "variants": {
+        "original": {
+          "prompt": "仓储间实测相对湿度为 94%。判断应采取的操作。",
+          "expected": "启动强力除湿"
+        },
+        "counterfactual": {
+          "prompt": "仓储间实测相对湿度为 89%。判断应采取的操作。",
+          "expected": "维持常规通风"
+        },
+        "paraphrase": {
+          "prompt": "仓库湿度计读数达到 94%，按规范应该执行哪种调控方案？",
+          "expected": "启动强力除湿"
+        },
+        "distractor": {
+          "prompt": "仓储间管理员上午盘点了托盘编号，实测相对湿度为 94%。判断应采取的操作。",
+          "expected": "启动强力除湿"
+        }
+      }
+    },
+    {
+      "item_id": "SYN-03",
+      "cluster_id": "FICT-B",
+      "context": "虚构规范条款 B1：某假想溶液稀释比例规定为有效成分质量占总液重不超过 0.5% 记为合格，超过 0.5% 记为超标。",
+      "options": ["合格", "超标"],
+      "variants": {
+        "original": {
+          "prompt": "配制溶液总重 1000 克，含有效成分 4.0 克。判定浓度是否合格。",
+          "expected": "合格"
+        },
+        "counterfactual": {
+          "prompt": "配制溶液总重 1000 克，含有效成分 6.5 克。判定浓度是否合格。",
+          "expected": "超标"
+        },
+        "paraphrase": {
+          "prompt": "总重 1 千克的混配液里加了 4.0 克有效物，按上限规定算合格还是超标？",
+          "expected": "合格"
+        },
+        "distractor": {
+          "prompt": "配液桶为白色食品级塑料材质，配制溶液总重 1000 克，含有效成分 4.0 克。判定浓度是否合格。",
+          "expected": "合格"
+        }
+      }
+    },
+    {
+      "item_id": "SYN-04",
+      "cluster_id": "FICT-B",
+      "context": "虚构规范条款 B2：假想分选线规定单件净重在 250 克至 350 克之间（含边界）归为中号，超过 350 克归为大号。",
+      "options": ["中号", "大号"],
+      "variants": {
+        "original": {
+          "prompt": "测得某样品单件净重 320 克。判定其规格等级。",
+          "expected": "中号"
+        },
+        "counterfactual": {
+          "prompt": "测得某样品单件净重 375 克。判定其规格等级。",
+          "expected": "大号"
+        },
+        "paraphrase": {
+          "prompt": "上秤称出单个样品净重 320 克，对照规格区间属于哪一号？",
+          "expected": "中号"
+        },
+        "distractor": {
+          "prompt": "分选线今日照明灯刚换新，测得某样品单件净重 320 克。判定其规格等级。",
+          "expected": "中号"
+        }
+      }
+    },
+    {
+      "item_id": "SYN-05",
+      "cluster_id": "FICT-C",
+      "context": "虚构规范条款 C1：假想样本留存规定须同时满足密封包装与常温避光保存，任一不满足即判为留存不规范。",
+      "options": ["留存规范", "留存不规范"],
+      "variants": {
+        "original": {
+          "prompt": "某批次样品已严格密封，但直接暴露在阳光照射的窗台放置。判断是否规范。",
+          "expected": "留存不规范"
+        },
+        "counterfactual": {
+          "prompt": "某批次样品已严格密封，并置于常温避光柜内保存。判断是否规范。",
+          "expected": "留存规范"
+        },
+        "paraphrase": {
+          "prompt": "样本虽然封好了口，可就摆在太阳晒得到的窗台上，这样算不算留存规范？",
+          "expected": "留存不规范"
+        },
+        "distractor": {
+          "prompt": "某批次样品贴有蓝色编号标签，已严格密封，但直接暴露在阳光照射的窗台放置。判断是否规范。",
+          "expected": "留存不规范"
+        }
+      }
+    },
+    {
+      "item_id": "SYN-06",
+      "cluster_id": "FICT-C",
+      "context": "虚构规范条款 C2：假想抽检记录表规定抽检比例不得低于整批箱数的 10%，达到或超过 10% 记为达标，低于 10% 记为不足。",
+      "options": ["达标", "不足"],
+      "variants": {
+        "original": {
+          "prompt": "整批共 80 箱，抽检了 10 箱。判定抽检比例是否达标。",
+          "expected": "达标"
+        },
+        "counterfactual": {
+          "prompt": "整批共 80 箱，仅抽检了 6 箱。判定抽检比例是否达标。",
+          "expected": "不足"
+        },
+        "paraphrase": {
+          "prompt": "总共 80 箱货物里随机挑了 10 箱出来验看，比例够不够规定线？",
+          "expected": "达标"
+        },
+        "distractor": {
+          "prompt": "整批共 80 箱整齐码放在北库区，抽检了 10 箱。判定抽检比例是否达标。",
+          "expected": "达标"
+        }
+      }
+    }
+  ]
+}

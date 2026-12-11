@@ -1,0 +1,31 @@
+{
+  "version": "0.2",
+  "synthetic_only": true,
+  "function_provenance": {
+    "formal_parse.py": {
+      "source": "脚本/run_prefix_diagnostic.py",
+      "source_sha256": "8f43b482adbc26f16b8f6361e11dd8dda0619c42575a6c84256b936ceda4d21b",
+      "function_source_sha256": {
+        "parse_last": "5d710baa36b5f05a4dd74d9d61c842226bf09399f7f61c91ea62046ad9b26674",
+        "score": "9630f9b9d9374a563efe86659755454723d0089029c190320610ce2ce58cf8a0",
+        "selfcheck": "330c63547db948ccbf97595bb30d2cbbffb5ee896f3413a684a1e40e626f0292"
+      }
+    },
+    "formal_statistics.py": {
+      "source": "脚本/phase2_statistics.py",
+      "source_sha256": "c4dde51c20dfd33312c2bebe4b5ddec4a0f2d1cd84c33fdfc2115632b86b551d",
+      "function_source_sha256": {
+        "intervals": "5b08a0ca62d59d5f07ee03b85bdd97e924aab8bb1f8b1a67b2efcbbe2c3d9fe0"
+      }
+    }
+  },
+  "files_sha256": {
+    "answers.py": "d88650b00dd4d0e49ae50f8b3787ae1191442fef4c5716c697ab7ba31de83a45",
+    "formal_parse.py": "310ac7552668506024fa94154f51351754949810d6e609645809afb896a7f27a",
+    "formal_statistics.py": "8951879efe1824fadbabd219f0a4465e71427d28c09c112b155c0ad24e8b54ee",
+    "README.md": "c125269288e94606d2be3ebbf426b813ce543f0ffb44453a323997296a68a6ee",
+    "replay.py": "185846411584bff649312411ca89a81ff9fad117f522dc85253525cb2a73db42",
+    "simulated_runs.jsonl": "bef674955f7effd9f4cacfe4a79a1746170096d59f47ff9934a0fb59001b5a9d",
+    "synthetic_items.json": "0c82f6db75aca44c582987d7658286ab9ed08f548de47583348c1291c3d34e4f"
+  }
+}

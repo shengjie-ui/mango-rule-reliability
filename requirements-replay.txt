@@ -1,0 +1,2 @@
+# CPU replay environment tested locally; not the training/inference environment.
+numpy==2.3.5

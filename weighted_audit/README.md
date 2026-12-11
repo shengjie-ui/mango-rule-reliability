@@ -1,0 +1,3 @@
+# Weighted AI-label replay supplement
+
+Run `python -B replay_weights.py` using Python3 standard library. The anonymous stratum memberships, N_h, n_h, inclusion probabilities and weights reproduce all published point estimates and intervals for240 sampled AI labels from the fixed37,800-output pool. These are not240 extra model generations or human expert labels. Source text, evidence quotes and original file paths are withheld; this reproduces weighted numeric calculations, not independent validation of the labels. The original estimator is byte-for-byte preserved; its original CLI expects private raw inputs, while replay_weights.py uses the stateless analyze API. No new sampling or GPU call occurs.
