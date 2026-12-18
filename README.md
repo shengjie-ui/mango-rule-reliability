@@ -7,7 +7,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements-replay.txt)
-[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-167%2C400-orange.svg)](#key-findings)
+[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-172%2C440-orange.svg)](#key-findings)
 [![Human Blind Review](https://img.shields.io/badge/Human%20Review-600%20Annotations%20(%CE%BA%3D0.84)-purple.svg)](#human-blind-review-reliability)
 [![Replay](https://img.shields.io/badge/CPU%20Replay-Zero%20GPU%20Required-brightgreen.svg)](#quick-start-zero-gpu-replay)
 
@@ -18,14 +18,14 @@
 ---
 
 <p align="center">
-  <img src="assets/fig0_graphical_abstract.png" width="92%" alt="Graphical Abstract: Five-stage diagnostic evaluation across 4 edge LLMs (167,400 formal runs)"/>
+  <img src="assets/fig0_graphical_abstract.png" width="92%" alt="Graphical Abstract: Five-stage diagnostic evaluation across 4 edge LLMs (172,440 formal runs)"/>
 </p>
 
 ## Overview
 
 In structured agricultural QA systems deployed on **8 GB consumer GPUs**, downstream software reads a closed label from the final line of an LLM response. Under aggressive 4-bit QLoRA fine-tuning on single-paragraph agronomy QA data, models often derive the right rule judgment in the body text yet fail strict grading simply by omitting the trailing `Answer:` line.
 
-This repository provides the **text-redacted scored derivatives, anonymized multi-rater human blind-review labels, sampling weights, and deterministic pure-CPU verification suite** supporting our evaluation across **19 public Chinese mango agronomy standards**, **126 locked non-overlapping confirmatory items (15 source documents)**, and **4 lightweight open-weight LLMs (167,400 formal runs; 31 model checkpoints)**.
+This repository provides the **text-redacted scored derivatives, anonymized multi-rater human blind-review labels, sampling weights, and deterministic pure-CPU verification suite** supporting our evaluation across **19 public Chinese mango agronomy standards**, **126 locked non-overlapping confirmatory items (15 source documents)**, and **4 lightweight open-weight LLMs (172,440 formal runs; 35 model checkpoints)**.
 
 > **No GPU or LLM API is required.** Every table count, paired accuracy/parseability trajectory, cluster-bootstrap contrast, 61-domain weighted failure estimate, and 4-rater Fleiss' κ can be reproduced locally in seconds via `python -B run_all.py`.
 
@@ -55,9 +55,19 @@ This repository provides the **text-redacted scored derivatives, anonymized mult
   <img src="assets/fig8_multifamily_generalization.png" width="92%" alt="Cross-family and cross-scale learning-rate dose response"/>
 </p>
 
-<!-- Format loss-mask ablation (S0 vs S1, 5,040 runs) is pending; this section will be added in v4.1.0. -->
+### 2. Controlled Supervision-Boundary Ablation (`S0` vs. `S1`, `Qwen3.5-4B`, `lr=2e-4`, 5,040 Runs)
 
-### 2. Human Blind Review Reliability (600 Independent Annotations)
+Keeping all `700/700` tokenized input sequences identical and shifting only the two `答案：` tokens into loss supervision (`34,805 → 36,205` supervised tokens/epoch) alters output presentation and produces **opposite movements under strict vs. post-hoc scoring**:
+
+| Scoring Definition (`N = 2,520` / arm) | `S0` (Masked `答案：`) | `S1` (Supervised `答案：`) | `S1 − S0` |
+| :--- | :---: | :---: | :---: |
+| **Primary: Frozen Strict Parser (Parseable / Correct)** | 28.02% / **25.91%** | 12.22% / **11.27%** | **−15.79 pp** / **−14.64 pp** (`[-17.03, -12.39]`) |
+| *Post-hoc Diagnostic 1*: Insert single `\n` before last inline `答案：`, keep all frozen parser rules | 31.94% / 29.25% | 71.55% / **65.12%** | +39.60 pp / **+35.87 pp** (+1,357 recovered) |
+| *Post-hoc Diagnostic 2*: Relaxed last inline `答案：` normalized unique match (incl. 72 duplicate-tag rows) | 31.94% / 29.25% | 74.40% / **67.98%** | +42.46 pp / **+38.73 pp** |
+
+> `U1` missing-tag drops from `1,536 → 459`, while `U2` inline-tag rises from `213 → 1,706` (`1,624` single-tag + `82` multi-tag). Because neither arm supervises the preceding newline, this controlled ablation demonstrates sensitivity of output formatting and strict downstream scoring to supervision boundaries, without claiming newline supervision as an independently tested sole cause or preserved reasoning on shifted parseable subsets.
+
+### 3. Human Blind Review Reliability (600 Independent Annotations)
 
 Four independent human reviewers (`R1–R4`) audited the identity-blinded 240-sample stratified pool using a **zero-prefill** web interface (`R1`: all 240 items; `R2–R4`: shared 120-item stratified subset; 0% exact quote overlap with primary AI audit):
 
@@ -82,6 +92,7 @@ python -B run_all.py
 3. `numeric_replay.py` — Recomputes all 50 `Qwen3.5-4B` formal groups (`54,000` rows), controlled-seed paired contrasts, and Stage-2 LOSO diagnostic ranges (`184` rows).
 4. `multifamily_replay.py` — Recomputes all `113,400` cross-family/cross-scale records (`Qwen3.5-2B`, `MiniCPM3-4B`, `Phi-3.5-mini`) and verifies exact paired point estimates & selection bias.
 5. `human_review_replay.py` — Recomputes 4-rater Fleiss' κ (`0.8385 / 0.8859`), pairwise Cohen's κ, and `R1` weighted sensitivity on the `N = 7,731` core unparsed domain (`600` annotations).
+6. `format_ablation_replay.py` — Verifies all `5,040` supervision-boundary ablation records (`S0` vs `S1`, `Qwen3.5-4B`, `lr=2e-4`): primary strict parseability/accuracy, both post-hoc diagnostics, `U1`/`U2` counts, and the exact paired `S1 − S0` two-seed item-mean differences.
 
 ---
 
@@ -103,10 +114,12 @@ mango-rule-reliability/
 ├── numeric_replay.py                          # Qwen3.5-4B (54,000) + Stage-2 (184) numeric verifier
 ├── multifamily_replay.py                      # 3-new-family (113,400) numeric verifier
 ├── human_review_replay.py                     # 4-rater human blind review (600) kappa & weight verifier
+├── format_ablation_replay.py                  # S0/S1 supervision-boundary ablation (5,040) verifier
 ├── assets/                                    # Publication figures displayed in README
 ├── data/
 │   ├── formal_scored_records.jsonl            # 54,000 anonymized Qwen3.5-4B formal records
 │   ├── multifamily_formal_scored_records.jsonl.gz  # 113,400 anonymized 3-family formal records
+│   ├── format_ablation_scored_records.jsonl   # 5,040 anonymized S0/S1 ablation records
 │   ├── stage1_AI_annotation_labels.jsonl      # 240 primary blind-audit labels (text-redacted)
 │   ├── stage1_human_review_4raters_labels.jsonl    # 600 anonymized 4-rater labels (R1–R4)
 │   ├── stage2_development_scored_records.jsonl     # 184 Stage-2 development diagnostic records
@@ -135,7 +148,7 @@ If you use this diagnostic framework, parser, or scored benchmark derivatives, p
   author = {shengjie-ui and contributors},
   year   = {2026},
   url    = {https://github.com/shengjie-ui/mango-rule-reliability},
-  note   = {MIT License reproducibility archive (v4); author metadata to be updated upon journal publication}
+  note   = {MIT License reproducibility archive (v4.1.0); author metadata to be updated upon journal publication}
 }
 ```
 

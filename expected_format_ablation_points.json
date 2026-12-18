@@ -1,0 +1,154 @@
+{
+  "verified_rows": 5040,
+  "arms_primary": {
+    "S0": {
+      "n": 2520,
+      "strict_accuracy": 0.25912698412698415,
+      "parseable": 0.28015873015873016,
+      "conditional_accuracy": 0.9249291784702549,
+      "requested_prefix_structure_rate": 0.2571428571428571,
+      "mean_generated_tokens": 69.57380952380953,
+      "unparsed_total": 1814,
+      "unparsed_no_answer_eos": 1536,
+      "unparsed_has_answer_drift_or_inline_eos": 277,
+      "unparsed_truncated_length": 1
+    },
+    "S1": {
+      "n": 2520,
+      "strict_accuracy": 0.1126984126984127,
+      "parseable": 0.12222222222222222,
+      "conditional_accuracy": 0.922077922077922,
+      "requested_prefix_structure_rate": 0.11071428571428571,
+      "mean_generated_tokens": 74.01349206349207,
+      "unparsed_total": 2212,
+      "unparsed_no_answer_eos": 459,
+      "unparsed_has_answer_drift_or_inline_eos": 1752,
+      "unparsed_truncated_length": 1
+    }
+  },
+  "primary_contrasts": [
+    {
+      "set": "primary",
+      "contrast": "S1-S0_two_seed_mean",
+      "metric": "parseable",
+      "difference": -0.15793650793650793,
+      "ci95": [
+        -0.1844841764972777,
+        -0.13070153725898906
+      ],
+      "ci99": [
+        -0.19291369493069566,
+        -0.12079172241548486
+      ],
+      "items": 126,
+      "source_clusters": 15
+    },
+    {
+      "set": "primary",
+      "contrast": "S1_seed102-S0_seed102",
+      "metric": "parseable",
+      "difference": -0.14523809523809522,
+      "ci95": [
+        -0.18151116281501622,
+        -0.10593095712861418
+      ],
+      "ci99": [
+        -0.19264866727941174,
+        -0.08982918201916013
+      ],
+      "items": 126,
+      "source_clusters": 15
+    },
+    {
+      "set": "primary",
+      "contrast": "S1_seed2026-S0_seed2026",
+      "metric": "parseable",
+      "difference": -0.17063492063492064,
+      "ci95": [
+        -0.19520095238095242,
+        -0.14741379310344832
+      ],
+      "ci99": [
+        -0.2040652072504332,
+        -0.14108476299402728
+      ],
+      "items": 126,
+      "source_clusters": 15
+    },
+    {
+      "set": "primary",
+      "contrast": "S1-S0_two_seed_mean",
+      "metric": "accuracy",
+      "difference": -0.14642857142857144,
+      "ci95": [
+        -0.17032554774700287,
+        -0.12387335730225638
+      ],
+      "ci99": [
+        -0.17896825396825394,
+        -0.11699995145631069
+      ],
+      "items": 126,
+      "source_clusters": 15
+    },
+    {
+      "set": "primary",
+      "contrast": "S1_seed102-S0_seed102",
+      "metric": "accuracy",
+      "difference": -0.12857142857142856,
+      "ci95": [
+        -0.1556338028169014,
+        -0.0981651376146789
+      ],
+      "ci99": [
+        -0.16423383733055263,
+        -0.08504672897196262
+      ],
+      "items": 126,
+      "source_clusters": 15
+    },
+    {
+      "set": "primary",
+      "contrast": "S1_seed2026-S0_seed2026",
+      "metric": "accuracy",
+      "difference": -0.1642857142857143,
+      "ci95": [
+        -0.19328358208955226,
+        -0.13839285714285715
+      ],
+      "ci99": [
+        -0.20327983894161633,
+        -0.13170711382113826
+      ],
+      "items": 126,
+      "source_clusters": 15
+    }
+  ],
+  "posthoc_diagnostics_reference": {
+    "note": "Post-hoc diagnostics on the same 5,040 texts; primary endpoint remains frozen strict parser.",
+    "S0": {
+      "n": 2520,
+      "strict_parse": 706,
+      "strict_correct": 653,
+      "single_newline_parse": 805,
+      "single_newline_correct": 737,
+      "relaxed_last_tag_parse": 805,
+      "relaxed_last_tag_correct": 737,
+      "U1_missing_ans": 1536,
+      "U2_inline_total": 213
+    },
+    "S1": {
+      "n": 2520,
+      "strict_parse": 308,
+      "strict_correct": 284,
+      "single_newline_parse": 1803,
+      "single_newline_correct": 1641,
+      "relaxed_last_tag_parse": 1875,
+      "relaxed_last_tag_correct": 1713,
+      "U1_missing_ans": 459,
+      "U2_inline_total": 1706,
+      "U2_inline_single_tag": 1624,
+      "U2_inline_multi_tag": 82
+    }
+  }
+}

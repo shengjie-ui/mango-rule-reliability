@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "Mango Rule Reliability: Decoupling Format Compliance from Rule-Judgment Reliability under Domain QLoRA Fine-Tuning"
 message: "If you use this repository, the diagnostic framework, or the scored benchmark derivatives, please cite it as below."
 type: software
-version: 4.0.0
+version: 4.1.0
 date-released: "2026-12-18"
 license: MIT
 repository-code: "https://github.com/shengjie-ui/mango-rule-reliability"
@@ -22,5 +22,5 @@ abstract: >-
   Text-redacted scored benchmark derivatives, anonymized multi-rater human blind-review
   labels, sampling weights, and a deterministic pure-CPU verification suite for a paired
   diagnostic evaluation of format compliance versus rule-judgment reliability under
-  domain QLoRA fine-tuning (167,400 formal runs across four lightweight open-weight LLMs).
+  domain QLoRA fine-tuning (172,440 formal runs across four lightweight open-weight LLMs, including a 5,040-run supervision-boundary ablation).
 notes: "Author metadata will be updated upon journal publication."

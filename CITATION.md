@@ -1,6 +1,6 @@
 # Citing the software
 
-Please reference **Mango Rule Reliability**, version **4.0.0**, its exact commit or release tag, and the repository URL:
+Please reference **Mango Rule Reliability**, version **4.1.0**, its exact commit or release tag, and the repository URL:
 
 https://github.com/shengjie-ui/mango-rule-reliability
 

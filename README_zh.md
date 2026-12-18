@@ -7,7 +7,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements-replay.txt)
-[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-167%2C400-orange.svg)](#关键发现)
+[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-172%2C440-orange.svg)](#关键发现)
 [![Human Blind Review](https://img.shields.io/badge/Human%20Review-600%20Annotations%20(%CE%BA%3D0.84)-purple.svg)](#人工盲审信度)
 [![Replay](https://img.shields.io/badge/CPU%20Replay-Zero%20GPU%20Required-brightgreen.svg)](#快速开始零-gpu-复算)
 
@@ -18,14 +18,14 @@
 ---
 
 <p align="center">
-  <img src="assets/fig0_graphical_abstract.png" width="92%" alt="Graphical Abstract：4 个边缘模型、167,400 次正式运行的五阶段诊断评测"/>
+  <img src="assets/fig0_graphical_abstract.png" width="92%" alt="Graphical Abstract：4 个边缘模型、172,440 次正式运行的五阶段诊断评测"/>
 </p>
 
 ## 概述
 
 在部署于 **8 GB 消费级 GPU** 的结构化农业问答系统中，下游软件从模型回复最后一行的闭合标签读取答案。在单段农艺问答数据上进行激进 4-bit QLoRA 微调后，模型常常在正文里已经给出正确的规则判断，却仅仅因为缺失末尾 `Answer:` 行而在严格评分下判错。
 
-本仓库公开支撑以下评测的**文本脱敏计分派生数据、匿名多人盲审标签、抽样权重与确定性纯 CPU 复算套件**：覆盖 **19 份公开中国芒果农艺标准**、**126 道锁定的互不重叠确认题（15 份来源文档）**、**4 个轻量级开源权重 LLM（167,400 次正式运行、31 个模型检查点）**。
+本仓库公开支撑以下评测的**文本脱敏计分派生数据、匿名多人盲审标签、抽样权重与确定性纯 CPU 复算套件**：覆盖 **19 份公开中国芒果农艺标准**、**126 道锁定的互不重叠确认题（15 份来源文档）**、**4 个轻量级开源权重 LLM（172,440 次正式运行、35 个模型检查点）**。
 
 > **不需要 GPU，也不需要任何 LLM API。** 所有表格计数、配对准确率/可解析率轨迹、整群自助法对比、61 域加权失败估计与 4 人 Fleiss' κ，都可通过 `python -B run_all.py` 在本机数秒内确定性复算。
 
@@ -55,9 +55,19 @@
   <img src="assets/fig8_multifamily_generalization.png" width="92%" alt="跨家族与跨规模的学习率剂量响应"/>
 </p>
 
-<!-- 格式损失掩码消融（S0 vs S1，5,040 条）尚未完成，完成后在 v4.1.0 补充。 -->
+### 2. 受控监督边界消融（`S0` vs `S1`，`Qwen3.5-4B`，`lr=2e-4`，5,040 次运行）
 
-### 2. 人工盲审信度（600 人次独立标注）
+保持 `700/700` 条 token 化输入序列完全不变，仅把两个 `答案：` token 移入 loss 监督（`34,805 → 36,205` 监督 token/epoch），会改变输出呈现方式，并在**严格评分与事后诊断评分下产生方向相反的变化**：
+
+| 评分口径（每臂 `N = 2,520`） | `S0`（`答案：` 被 mask） | `S1`（`答案：` 纳入监督） | `S1 − S0` |
+| :--- | :---: | :---: | :---: |
+| **主终点：冻结严格解析器（可解析率 / 严格正确率）** | 28.02% / **25.91%** | 12.22% / **11.27%** | **−15.79 pp** / **−14.64 pp**（`[-17.03, -12.39]`） |
+| *事后诊断 1*：在最后一个行内 `答案：` 前插入单个 `\n`，其余冻结解析器规则不变 | 31.94% / 29.25% | 71.55% / **65.12%** | +39.60 pp / **+35.87 pp**（+1,357 条恢复） |
+| *事后诊断 2*：宽松的末标签归一化唯一匹配（含 72 条重复标签行） | 31.94% / 29.25% | 74.40% / **67.98%** | +42.46 pp / **+38.73 pp** |
+
+> `U1` 缺标签从 `1,536 → 459` 下降，而 `U2` 行内标签从 `213 → 1,706` 上升（`1,624` 单标签 + `82` 多标签）。由于两臂都没有监督前置换行，这项受控消融只说明输出格式与严格下游评分对监督边界的敏感性，不主张「换行监督」是被独立检验的唯一原因，也不主张平移后可解析子集上的推理保持不变。
+
+### 3. 人工盲审信度（600 人次独立标注）
 
 四位独立人工复核人（`R1–R4`）通过**零预填**网页界面审计了身份盲化的 240 题分层样本池（`R1`：全部 240 题；`R2–R4`：共享的 120 题分层子集；与主 AI 审计的原文引用重叠为 0%）：
 
@@ -82,6 +92,7 @@ python -B run_all.py
 3. `numeric_replay.py` —— 复算全部 50 个 `Qwen3.5-4B` 正式分组（54,000 行）、受控种子配对对比与 Stage-2 LOSO 诊断范围（184 行）。
 4. `multifamily_replay.py` —— 复算全部 113,400 条跨家族/跨规模记录（`Qwen3.5-2B`、`MiniCPM3-4B`、`Phi-3.5-mini`），核验精确配对点估计与选择偏差。
 5. `human_review_replay.py` —— 复算 4 人 Fleiss' κ（0.8385 / 0.8859）、两两 Cohen's κ，以及 `R1` 在 `N = 7,731` 核心不可解析域上的加权敏感性（600 条标注）。
+6. `format_ablation_replay.py` —— 校验全部 5,040 条监督边界消融记录（`S0` vs `S1`，`Qwen3.5-4B`，`lr=2e-4`）：主终点严格可解析率/准确率、两种事后诊断、`U1`/`U2` 计数，以及精确配对 `S1 − S0` 两训练种子题目均值差。
 
 ---
 
@@ -103,10 +114,12 @@ mango-rule-reliability/
 ├── numeric_replay.py                          # Qwen3.5-4B（54,000）+ Stage-2（184）数值校验
 ├── multifamily_replay.py                      # 3 个新家族（113,400）数值校验
 ├── human_review_replay.py                     # 4 人盲审（600）κ 与权重校验
+├── format_ablation_replay.py                  # S0/S1 监督边界消融（5,040）校验
 ├── assets/                                    # README 展示用出版级配图
 ├── data/
 │   ├── formal_scored_records.jsonl            # 54,000 条匿名 Qwen3.5-4B 正式记录
 │   ├── multifamily_formal_scored_records.jsonl.gz  # 113,400 条匿名 3 家族正式记录
+│   ├── format_ablation_scored_records.jsonl   # 5,040 条匿名 S0/S1 消融记录
 │   ├── stage1_AI_annotation_labels.jsonl      # 240 条主盲审标签（文本脱敏）
 │   ├── stage1_human_review_4raters_labels.jsonl    # 600 条匿名 4 人标签（R1–R4）
 │   ├── stage2_development_scored_records.jsonl     # 184 条 Stage-2 开发诊断记录
@@ -135,7 +148,7 @@ mango-rule-reliability/
   author = {shengjie-ui and contributors},
   year   = {2026},
   url    = {https://github.com/shengjie-ui/mango-rule-reliability},
-  note   = {MIT License reproducibility archive (v4); author metadata to be updated upon journal publication}
+  note   = {MIT License reproducibility archive (v4.1.0); author metadata to be updated upon journal publication}
 }
 ```
 
