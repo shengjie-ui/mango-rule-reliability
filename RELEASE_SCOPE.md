@@ -1,9 +1,20 @@
-# Release scope
+# Release scope (v4.0.0, public)
 
-This is the source release of the method and numeric replay toolkit, version1.0.0, derived from the verified local v3 numerical archive. All frozen data rows and core parser/statistics/weighted-estimator files retain their original bytes. Packaging documentation, the manifest and the unified release entry are maintained separately from the manuscript.
+This release is the public, MIT-licensed reproducibility archive accompanying the diagnostic evaluation *Decoupling Format Compliance from Rule-Judgment Reliability under Domain QLoRA Fine-Tuning*. Every file in this repository is publicly released under the terms in `LICENSE`.
 
-Run `python -B run_all.py` to verify the file lock, formal/development score consistency, weighted AI-label estimation, fictional parser examples, controlled paired point estimates, and both Stage-2 leave-one-source-out endpoints. No inference, GPU or API access occurs during this command.
+## What this release includes
 
-Raw prompts, real generated text, token sequences, copyrighted PDFs, model weights, private mappings and manuscript files are excluded. This is partial numerical reproducibility, not full raw-data or training/inference replication. AI labels remain AI-author self-audits. No DOI is assigned by this release.
+- **167,400 anonymized formal scored records**: 54,000 for the primary `Qwen3.5-4B` study (`data/formal_scored_records.jsonl`) and 113,400 for the three extension families `Qwen3.5-2B`, `MiniCPM3-4B` and `Phi-3.5-mini` (`data/multifamily_formal_scored_records.jsonl.gz`).
+- **240 text-redacted primary AI blind-audit labels** (`data/stage1_AI_annotation_labels.jsonl`) and **600 anonymized independent human blind-review labels** from four raters `R1–R4` (`data/stage1_human_review_4raters_labels.jsonl`).
+- **184 Stage-2 development scored records** (`data/stage2_development_scored_records.jsonl`).
+- Sampling design, inclusion weights and the exact estimator for **61 weighted domains** (`weighted_audit/`), the frozen strict parser and synthetic demo suite (`minimal_cpu_v0_2/`), the four-track structural item validator (`schema_tools/`), and the deterministic pure-CPU verification suite (`run_all.py` and its replay scripts).
 
-The local source directory was verified on Windows with Python3.12/NumPy2.3.5. Cross-platform CI executes the same checks and reports its actual outcome. Preserve file bytes when downloading or checking out: `.gitattributes` disables automatic newline conversion because the manifests lock exact historical bytes.
+## What this release excludes
+
+Copyrighted third-party Chinese agricultural standard PDFs, raw standard clauses, verbatim prompts, free-form generated texts, token sequences, LoRA adapter weights, and the private identifier mapping (`PRIVATE_record_mapping_NOT_FOR_RELEASE.json`) are **not** distributed. Public Chinese national and local standards remain available through their official channels (`openstd.samr.gov.cn`, `dbba.sacinfo.org.cn`).
+
+## Honest reproduction boundary
+
+`python -B run_all.py` deterministically reproduces every table count, paired accuracy/parseability trajectory, controlled-seed paired contrast, 61-domain weighted failure estimate, and the 4-rater Fleiss' κ / pairwise Cohen's κ values reported in the README. It does **not** re-run GPU training or inference, does **not** re-parse withheld model output text, and does **not** substitute for external human annotation. The 240 primary labels remain an AI-authored self-audit; the 600 human labels are the independent human reference. The controlled format loss-mask ablation (`S0` vs `S1`, 5,040 runs) is not part of v4.0.0 and will be added in a later release.
+
+The local reference environment is Python 3.12 with NumPy 2.3.5; the replay dependency is declared as `numpy>=1.24` for portability.

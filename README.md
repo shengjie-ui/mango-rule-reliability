@@ -1,54 +1,142 @@
-# Mango Rule Reliability
+<div align="center">
 
-[中文说明](README_zh.md)
+# 🥭 Mango Rule Reliability (`mango-rule-reliability`)
 
-A CPU-only method and numeric replay toolkit for auditing rule-execution reliability, output parseability and visible-rationale perturbations in a Chinese mango-agronomy evaluation. The code separates strict correctness from parseability and keeps formal evaluations, AI audit labels and development diagnostics distinct.
+**Decoupling Format Compliance from Rule-Judgment Reliability under Domain QLoRA Fine-Tuning**  
+*A Paired Diagnostic Evaluation Benchmark on Chinese Mango Agronomy Standards*
 
-## Quick start
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements-replay.txt)
+[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-167%2C400-orange.svg)](#key-findings)
+[![Human Blind Review](https://img.shields.io/badge/Human%20Review-600%20Annotations%20(%CE%BA%3D0.84)-purple.svg)](#human-blind-review-reliability)
+[![Replay](https://img.shields.io/badge/CPU%20Replay-Zero%20GPU%20Required-brightgreen.svg)](#quick-start-zero-gpu-replay)
+
+[English](README.md) | [简体中文](README_zh.md) | [Release Scope & Privacy](RELEASE_SCOPE.md)
+
+</div>
+
+---
+
+<p align="center">
+  <img src="assets/fig0_graphical_abstract.png" width="92%" alt="Graphical Abstract: Five-stage diagnostic evaluation across 4 edge LLMs (167,400 formal runs)"/>
+</p>
+
+## Overview
+
+In structured agricultural QA systems deployed on **8 GB consumer GPUs**, downstream software reads a closed label from the final line of an LLM response. Under aggressive 4-bit QLoRA fine-tuning on single-paragraph agronomy QA data, models often derive the right rule judgment in the body text yet fail strict grading simply by omitting the trailing `Answer:` line.
+
+This repository provides the **text-redacted scored derivatives, anonymized multi-rater human blind-review labels, sampling weights, and deterministic pure-CPU verification suite** supporting our evaluation across **19 public Chinese mango agronomy standards**, **126 locked non-overlapping confirmatory items (15 source documents)**, and **4 lightweight open-weight LLMs (167,400 formal runs; 31 model checkpoints)**.
+
+> **No GPU or LLM API is required.** Every table count, paired accuracy/parseability trajectory, cluster-bootstrap contrast, 61-domain weighted failure estimate, and 4-rater Fleiss' κ can be reproduced locally in seconds via `python -B run_all.py`.
+
+<p align="center">
+  <img src="assets/fig1_architecture.png" width="92%" alt="Evaluation architecture and diagnostic pipeline"/>
+</p>
+
+---
+
+## Key Findings
+
+### 1. Cross-Model & Cross-Scale Dose Response (126 Locked Original Items)
+
+| Edge Model (8 GB VRAM) | Peak Train VRAM | `Base` Strict / Parse (%) | `1e-5` Strict / Parse (%) | `5e-5` Strict / Parse (%) | `2e-4` Strict / Parse (%) | Same-12 Clean-Prefix Parse Recovery |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`Qwen3.5-4B`** *(Primary, 54,000 runs)* | 6,106 MB | 93.33 / 98.17 | 92.94 / 98.06 | 83.89 / 89.72 | **22.58 / 24.56** | `2e-4`: **+49.17 pp** |
+| **`Qwen3.5-2B`** *(Scale-down, 37,800 runs)* | 4,217 MB | 77.54 / 94.52 | 75.67 / 91.51 | **30.20 / 37.50** | **14.01 / 23.73** | `5e-5`: **+47.50 pp** |
+| **`MiniCPM3-4B`** *(Cross-family, 37,800 runs)* | 3,537 MB | 66.43 / 95.56 | 65.87 / 95.24 | 66.31 / 93.97 | 56.59 / 87.46 | `2e-4`: +7.50 pp |
+| **`Phi-3.5-mini`** *(Low-baseline endpoint, 37,800 runs)* | 3,132 MB | 22.70 / 34.92 | 22.10 / 31.03 | 5.04 / 6.43 | 2.98 / 3.97 | `5e-5`: +45.42 pp |
+
+- **No conservative QLoRA gain even without ceiling effects**: `1e-5` shows zero reliable accuracy gain over `Base` on `Qwen3.5-4B` (`-0.40 pp`), `Qwen3.5-2B` (`-1.87 pp`), and `MiniCPM3-4B` (`-0.56 pp`).
+- **Capacity-modulated format cliff**: `Qwen3.5-2B` shifts the pure format-omission cliff leftward from `2e-4` to `5e-5` (`1,031/1,575` unparsed are `U1` normal-`<eos>` missing answer line) before entering format + content degradation at `2e-4`.
+- **Architectural boundary**: `MiniCPM3-4B` defaults to 9.5-token single-line bare labels (`1.3%` two-part structure) and therefore avoids an `<eos>` omission cliff (`U1` = only `20/2,520` at `2e-4`).
+- **Selective-classification trap**: Reporting conditional accuracy on parseable outputs alone introduces positive easy-item selection bias (`+2.35 pp` on `Qwen3.5-4B` at `2e-4`; up to `+54.34 pp` on `Phi-3.5-mini` at `5e-5`).
+
+<p align="center">
+  <img src="assets/fig8_multifamily_generalization.png" width="92%" alt="Cross-family and cross-scale learning-rate dose response"/>
+</p>
+
+<!-- Format loss-mask ablation (S0 vs S1, 5,040 runs) is pending; this section will be added in v4.1.0. -->
+
+### 2. Human Blind Review Reliability (600 Independent Annotations)
+
+Four independent human reviewers (`R1–R4`) audited the identity-blinded 240-sample stratified pool using a **zero-prefill** web interface (`R1`: all 240 items; `R2–R4`: shared 120-item stratified subset; 0% exact quote overlap with primary AI audit):
+
+- **4-Rater Inter-Rater Reliability (`n = 120 × 4`)**: Fleiss' **κ = 0.8385** (fine labels `L0–L6`) and **κ = 0.8859** (functional grouping merging `L2/L3` content errors; 85.83% unanimous agreement).
+- **Human vs. Primary Audit Agreement**: `R1` (`n = 240`) reaches **92.08% (κ = 0.8786)**; `R2–R4` (`n = 120` each) reach **87.50%–93.33% (κ = 0.8132–0.8993)**.
+- **Weighted Core Domain Stability (`Qwen3.5-4B lr2e4 unparsed, N = 7,731, n = 32`)**: Primary audit estimates **78.04%** pure format failure (`L1`) and **15.65%** content error (`L2/L3`); full independent human audit (`R1`) yields **78.20%** `L1` (+ 3.07% synonym `L0`) and **12.42%** `L2/L3` (`L4` = 6.31% in both; `L5` explicit premise refutation = **0 / 600** across all human annotations).
+
+---
+
+## Quick Start (Zero-GPU Replay)
 
 ```bash
 git clone https://github.com/shengjie-ui/mango-rule-reliability.git
 cd mango-rule-reliability
-python -m pip install -r requirements-replay.txt
+pip install -r requirements-replay.txt
 python -B run_all.py
 ```
 
-Python 3.12 and NumPy 2.3.5 are the pinned CPU replay environment. No CUDA, model weights, LLM API key or training framework is required. The entry point does not invoke a model or a GPU. GitHub Actions runs the same verification on Windows and Linux; the Actions tab records its actual status.
+### Verification Coverage (`run_all.py`)
+1. `verify_archive.py` — Validates SHA-256 checksums in `MANIFEST.json`, row counts across all JSONL derivatives, and replays all **61 weighted Stage-1 domains** (`weighted_audit/replay_weights.py`).
+2. `minimal_cpu_v0_2/replay.py` — Runs 11 parser unit self-checks and synthetic cluster-bootstrap sanity checks.
+3. `numeric_replay.py` — Recomputes all 50 `Qwen3.5-4B` formal groups (`54,000` rows), controlled-seed paired contrasts, and Stage-2 LOSO diagnostic ranges (`184` rows).
+4. `multifamily_replay.py` — Recomputes all `113,400` cross-family/cross-scale records (`Qwen3.5-2B`, `MiniCPM3-4B`, `Phi-3.5-mini`) and verifies exact paired point estimates & selection bias.
+5. `human_review_replay.py` — Recomputes 4-rater Fleiss' κ (`0.8385 / 0.8859`), pairwise Cohen's κ, and `R1` weighted sensitivity on the `N = 7,731` core unparsed domain (`600` annotations).
 
-## Included checks and data
+---
 
-| Material | Count | What the check establishes |
-|---|---:|---|
-| Formal scored derivatives | 54,000 | Unique generation keys, score logic, 50 phase/model count groups and controlled paired point estimates |
-| Stage-1 AI-author audit labels | 240 | Sampling design, weights and numerical reproduction of 61 domains |
-| Stage-2 development scored derivatives | 184 | 52 references plus 132 continuations; 12 smoke continuations are excluded from the 120 main continuations |
-| Synthetic parser replay | 24 records / 6 fictional items | Frozen parser behavior and example clustered statistics |
-| Stage-2 paired endpoints | 4 regimes | Primary and secondary target shifts plus separate leave-one-source-out ranges |
-
-The 54,000 formal rows contain 12,600 Original, 12,600 Counterfactual, 12,600 Paraphrase, 12,600 Distractor and 3,600 external-prefix rationale runs. The four main tasks cover 126 items and 15 source clusters; the rationale task covers 12 items and 5 clusters. Repeated generations are not independent benchmark items. Primary comparisons use training seeds102 and2026; historical seed42 is auxiliary. The 240 labels are sampled from formal outputs and are not additional model generations or external expert annotations.
-
-## Layout
+## Repository Structure
 
 ```text
-run_all.py                   Unified verification entry point
-numeric_replay.py            Real scored-record counts and paired point replay
-expected_numeric_points.json
-data/                        Redacted scored derivatives and audit summaries
-weighted_audit/              Stratified sampling design and exact weighted estimator
-minimal_cpu_v0_2/            Frozen parser/statistics code and fictional examples
-schema_tools/                Four-track item structure validator
-companion_docs/              Minimal-bundle dictionary and adaptation notes
-MANIFEST.json                SHA-256 file lock
+mango-rule-reliability/
+├── README.md                                  # English documentation (this page)
+├── README_zh.md                               # 简体中文项目主页说明
+├── RELEASE_SCOPE.md                           # Explicit data scope, redaction & copyright boundaries
+├── LICENSE                                    # MIT License
+├── CITATION.cff                               # GitHub citation metadata
+├── MANIFEST.json                              # Portable SHA-256 inventory of all archived files
+├── REPRODUCIBILITY.md                         # Reproduction commands & environment notes
+├── DATA_RELEASE.md                            # Released-field list & exclusions
+├── requirements-replay.txt                    # Minimal pure-CPU dependency (NumPy)
+├── run_all.py                                 # Unified single-command CPU verification entry
+├── verify_archive.py                          # SHA-256, row-count & weighted-domain verifier
+├── numeric_replay.py                          # Qwen3.5-4B (54,000) + Stage-2 (184) numeric verifier
+├── multifamily_replay.py                      # 3-new-family (113,400) numeric verifier
+├── human_review_replay.py                     # 4-rater human blind review (600) kappa & weight verifier
+├── assets/                                    # Publication figures displayed in README
+├── data/
+│   ├── formal_scored_records.jsonl            # 54,000 anonymized Qwen3.5-4B formal records
+│   ├── multifamily_formal_scored_records.jsonl.gz  # 113,400 anonymized 3-family formal records
+│   ├── stage1_AI_annotation_labels.jsonl      # 240 primary blind-audit labels (text-redacted)
+│   ├── stage1_human_review_4raters_labels.jsonl    # 600 anonymized 4-rater labels (R1–R4)
+│   ├── stage2_development_scored_records.jsonl     # 184 Stage-2 development diagnostic records
+│   └── training_supervision_audit.json        # Content-free A700 token supervision summary
+├── weighted_audit/                            # Sampling design, weights & 61-domain estimator
+├── minimal_cpu_v0_2/                          # Frozen strict parser & synthetic demo suite
+└── schema_tools/                              # Four-track structural item validator
 ```
 
-See [DATA_RELEASE.md](DATA_RELEASE.md), [RELEASE_SCOPE.md](RELEASE_SCOPE.md) and [REPRODUCIBILITY.md](REPRODUCIBILITY.md) before interpreting the outputs. `companion_docs/` documents the original minimal replay subset; this root README defines the scope of the complete release.
+---
 
-## Interpretation limits
+## Scope, Privacy & Data Availability
 
-These are scored, text-redacted derivatives. Actual prompts, generated text, token sequences, copyrighted standard PDFs, weights, private ID mappings and the manuscript are not included. The archive permits score aggregation and paired numerical checks, but not independent re-parsing of withheld text or complete training/inference reproduction. The real-record replay does not recreate every published bootstrap interval; it reproduces point estimates and Stage-2 sensitivity ranges. Synthetic bootstrap outputs are examples, not model performance evidence.
+- **Included**: Text-redacted scored derivatives with stable anonymous IDs (`I0001–I0126`, `S001–S015`, `R1–R4`), SHA-256 provenance hashes, sampling weights, and deterministic pure-CPU verification scripts under the **MIT License**.
+- **Excluded by design**: Copyrighted third-party Chinese agricultural standard PDFs, raw standard clauses, verbatim prompts, free-form generated texts, LoRA adapter weights, and private ID mappings. Public Chinese national and local standards can be accessed legally via `openstd.samr.gov.cn` and `dbba.sacinfo.org.cn`.
 
-Stage-2 calibration did not pass. Unequal eligible item subsets must not be used for unconditional cross-model ranking. Visible-prefix responsiveness is not a direct measurement of latent chain-of-thought faithfulness, and absence of a detectable difference is not equivalence. No universal or cross-family claim is established by this single-family study.
+---
 
-## License and citation
+## Citation
 
-Original repository code, documentation, synthetic examples and released score derivatives are provided under the [MIT License](LICENSE). Third-party standards and dependencies retain their own rights; this license does not grant rights to materials excluded from the repository. See [CITATION.md](CITATION.md) for software citation. No paper DOI is asserted.
+If you use this diagnostic framework, parser, or scored benchmark derivatives, please cite:
+
+```bibtex
+@misc{mango_rule_reliability_2026,
+  title  = {Decoupling Format Compliance from Rule-Judgment Reliability under Domain QLoRA Fine-Tuning: A Paired Diagnostic Evaluation on Chinese Mango Agronomy Standards},
+  author = {shengjie-ui and contributors},
+  year   = {2026},
+  url    = {https://github.com/shengjie-ui/mango-rule-reliability},
+  note   = {MIT License reproducibility archive (v4); author metadata to be updated upon journal publication}
+}
+```
+
+A machine-readable record is also available in [`CITATION.cff`](CITATION.cff).

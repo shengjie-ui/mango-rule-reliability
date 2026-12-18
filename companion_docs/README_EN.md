@@ -55,6 +55,6 @@ The minimal bundle mirrors exact verbatim production parsing and statistical fun
 
 ## 4. Citation, Standards Access & Licensing Guidance
 
-- **Code & Documentation**: MIT License; see the actual root LICENSE. This release supersedes the earlier draft licensing recommendation.
+- **Code & Documentation**: Recommended release under MIT License; synthetic benchmark schemas under CC-BY-4.0.
 - **Chinese Agricultural Standards**: No third-party copyrighted standard PDFs are redistributed in this repository. Official texts are publicly searchable and accessible via China's official standard portals: National Standard Public Service Platform (`https://openstd.samr.gov.cn/`) and Local Standard Filing Portal (`https://dbba.sacinfo.org.cn/`).
-- **Article citation**: Not assigned by this software release; see the root CITATION.md.
+- **Manuscript Reference**: Accompanying manuscript `v0.9.2` (*Separating Format Compliance from Rule Faithfulness under Domain QLoRA Fine-Tuning: A Multi-Variant Diagnostic Benchmark for Chinese Mango Agronomy Decision Support*).
