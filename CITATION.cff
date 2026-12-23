@@ -2,12 +2,12 @@ cff-version: 1.2.0
 title: "Format versus Content: Reliability and Output Failure Modes of Domain-Fine-Tuned Small Language Models on Chinese Mango Agronomy Standards"
 message: "If you use this repository, the diagnostic framework, prompt templates, or scored benchmark derivatives, please cite it as below."
 type: software
-version: 4.2.0
+version: 4.3.0
 date-released: "2026-12-23"
 license: MIT
 repository-code: "https://github.com/shengjie-ui/mango-rule-reliability"
 url: "https://github.com/shengjie-ui/mango-rule-reliability"
-doi: "10.5281/zenodo.25553921"
+# doi: "10.5281/zenodo.XXXXXXX"  # Uncomment after publishing GitHub Release v4.2.0 via Zenodo
 authors:
   - name: "shengjie-ui"
   - name: "contributors"

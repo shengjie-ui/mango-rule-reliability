@@ -1,0 +1,23 @@
+# Extended Results Archive (v4.3.0)
+
+To keep the main manuscript concise and focused (*Agriculture*, MDPI), detailed auxiliary tables, supplementary control breakdowns, exploratory diagnostics, and retired figures are permanently archived here under Zenodo Concept DOI [`10.5281/zenodo.25553920`](https://doi.org/10.5281/zenodo.25553920) rather than submitted as a separate Supplementary Materials Word document.
+
+## Reviewer Navigation Index
+
+| Resource | Location in Repository | Contents |
+|---|---|---|
+| **Task #01 Answer-Only Alignment Control** (10,584 runs) | [`task01_answer_only_report.md`](task01_answer_only_report.md), [`task01_answer_only_summary.json`](task01_answer_only_summary.json) | `Qwen3.5-4B` & `Qwen3.5-2B` across `chat_answer_only` and `raw_train_template` with 15-cluster 95%/99% CIs |
+| **Task #02 Cross-Scale S0/S1 Replication** (1,260 pairs) | [`task02_qwen2b_s0_s1_report.md`](task02_qwen2b_s0_s1_report.md), [`task02_qwen2b_s0_s1_summary.json`](task02_qwen2b_s0_s1_summary.json) | `Qwen3.5-2B` (lr = 2e-4, seeds 102 & 2026) strict + post-hoc CIs, bucket counts, and exact paired transition matrix |
+| **Extended Tables & Exploratory Diagnostics** | [`extended_tables_and_diagnostics.md`](extended_tables_and_diagnostics.md) | 19-standard breakdown, dev-set P1–P6 error modes, 4B/2B S0–S1 transition matrices, external premise probes, and dev calibration scorecard |
+| **126-Item Redacted Metadata Index** | [`../metadata/benchmark_126_redacted_index.csv`](../metadata/benchmark_126_redacted_index.csv) | All 126 formal items with standard ID, clause, exact PDF page, topic, tier, and polarity |
+| **A_700 27-Source Inventory & QC Protocol** | [`../metadata/A700_27_sources_and_protocol.md`](../metadata/A700_27_sources_and_protocol.md) | Complete 27-document classification table and anti-contamination protocol |
+| **49:7-to-30:26 Polarity Sensitivity Audit** | [`../metadata/polarity_49_7_sensitivity.md`](../metadata/polarity_49_7_sensitivity.md) | Exact reconstruction verifying 12/12 direction and significance invariance |
+| **Model SHA-256 Fingerprints, Hardware & AI Ledger** | [`../metadata/models_hardware_ai_disclosure.md`](../metadata/models_hardware_ai_disclosure.md) | Model IDs, licenses, hardware specs, and MDPI generative AI disclosure |
+| **Exact Prompt Templates & 5 Illustrative Items** | [`../prompts/prompt_templates.md`](../prompts/prompt_templates.md), [`../examples/sample_items_5.json`](../examples/sample_items_5.json) | Exact zero-shot and alignment prompts + 5 curated sample items |
+| **Retired / Extended High-Resolution Figures** | [`figures/`](figures/) | `Fig1_architecture.png`, `Fig2_benchmark_training.png`, `Fig6_human_blind_review.png`, `FigS1_variants_matrix.png`, `FigS2_robustness_seeds.png`, `FigS3_premise_probes.png`, `FigS4_dev_calibration.png` |
+
+## Per-Run De-Identified Scored Logs (Zero Copyrighted Text)
+
+- [`task01_answer_only_scored.jsonl.gz`](task01_answer_only_scored.jsonl.gz): all **10,584** scored per-run records for Task #01 (raw model/standard text stripped).
+- [`task02_qwen2b_s0_s1_scored.jsonl.gz`](task02_qwen2b_s0_s1_scored.jsonl.gz): all **2,520** scored per-run records (1,260 exact pairs) for Task #02 (raw model/standard text stripped).
+- [`replay_task01_task02.py`](replay_task01_task02.py): offline CPU verifier (`python -B extended_results/replay_task01_task02.py`) reproducing all Task #01 and Task #02 summary points from the gzipped logs.

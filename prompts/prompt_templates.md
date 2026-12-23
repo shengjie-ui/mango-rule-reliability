@@ -55,3 +55,19 @@ All `700` single-turn Chinese mango agronomy QA training sequences share the exa
 请直接输出唯一正确的完整候选答案文本，不添加解释。
 答案：
 ```
+
+## 4. Exact S0 vs. S1 loss-mask boundary (`max_length = 384`; 0 truncations across all four models)
+
+```python
+# Exact S0 vs. S1 loss-mask boundary (max_length = 384, 0 truncations across all 4 models)
+if serialization == "S0":
+    prompt_ids = tokenizer(f"问题：{row['q']}\n答案：", add_special_tokens=False)["input_ids"]
+    answer_ids = tokenizer(row["a"] + tokenizer.eos_token, add_special_tokens=False)["input_ids"]
+else:  # S1: identical input_ids; only the two "答案：" tokens are unmasked into loss
+    prompt_ids = tokenizer(f"问题：{row['q']}\n", add_special_tokens=False)["input_ids"]
+    answer_ids = tokenizer("答案：" + row["a"] + tokenizer.eos_token, add_special_tokens=False)["input_ids"]
+
+input_ids = (prompt_ids + answer_ids)[:384]
+labels    = ([-100] * len(prompt_ids) + answer_ids)[:384]
+attention_mask = [1] * len(input_ids)
+```

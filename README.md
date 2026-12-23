@@ -165,3 +165,8 @@ A machine-readable record is also available in [`CITATION.cff`](CITATION.cff).
 - **`49:7 → 30:26` Polarity Sensitivity Reconstruction**: [`metadata/polarity_49_7_sensitivity.md`](metadata/polarity_49_7_sensitivity.md)
 - **Model SHA-256 Fingerprints, Hardware & MDPI AI Disclosure**: [`metadata/models_hardware_ai_disclosure.md`](metadata/models_hardware_ai_disclosure.md)
 - **Copyright-Compliant Academic Verification (DUA) & Zenodo Guide**: [`DUA_COPYRIGHT_ACCESS.md`](DUA_COPYRIGHT_ACCESS.md), [`ZENODO_RELEASE_GUIDE.md`](ZENODO_RELEASE_GUIDE.md)
+
+
+## Extended Results (`extended_results/`)
+
+Starting in **v4.3.0**, all extended tables, supplementary control summaries (`Task #01` answer-only alignment control, 10,584 runs; `Task #02` `Qwen3.5-2B` S0/S1 cross-scale replication, 1,260 exact pairs), exploratory premise-probe/calibration diagnostics, and retired figures are organized under [`extended_results/`](extended_results/README.md) in place of a standalone Supplementary Materials document (Zenodo Concept DOI: `10.5281/zenodo.25553920`).
