@@ -7,7 +7,7 @@ date-released: "2026-12-23"
 license: MIT
 repository-code: "https://github.com/shengjie-ui/mango-rule-reliability"
 url: "https://github.com/shengjie-ui/mango-rule-reliability"
-# doi: "10.5281/zenodo.XXXXXXX"  # Uncomment after publishing GitHub Release v4.2.0 via Zenodo
+doi: "10.5281/zenodo.25561281"
 authors:
   - name: "shengjie-ui"
   - name: "contributors"
