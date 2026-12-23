@@ -1,26 +1,29 @@
 cff-version: 1.2.0
-title: "Mango Rule Reliability: Decoupling Format Compliance from Rule-Judgment Reliability under Domain QLoRA Fine-Tuning"
-message: "If you use this repository, the diagnostic framework, or the scored benchmark derivatives, please cite it as below."
+title: "Format versus Content: Reliability and Output Failure Modes of Domain-Fine-Tuned Small Language Models on Chinese Mango Agronomy Standards"
+message: "If you use this repository, the diagnostic framework, prompt templates, or scored benchmark derivatives, please cite it as below."
 type: software
-version: 4.1.0
-date-released: "2026-12-18"
+version: 4.2.0
+date-released: "2026-12-23"
 license: MIT
 repository-code: "https://github.com/shengjie-ui/mango-rule-reliability"
 url: "https://github.com/shengjie-ui/mango-rule-reliability"
+# doi: "10.5281/zenodo.XXXXXXX"  # Uncomment after publishing GitHub Release v4.2.0 via Zenodo
 authors:
   - name: "shengjie-ui"
   - name: "contributors"
 keywords:
-  - llm-evaluation
+  - agricultural-decision-support-systems
+  - large-language-models
+  - domain-fine-tuning
+  - agronomic-standard-compliance
+  - output-failure-modes
+  - mango-production-management
   - qlora
-  - instruction-following
-  - selective-classification
-  - agricultural-ai
   - reproducibility
-  - counterfactual-evaluation
 abstract: >-
-  Text-redacted scored benchmark derivatives, anonymized multi-rater human blind-review
-  labels, sampling weights, and a deterministic pure-CPU verification suite for a paired
-  diagnostic evaluation of format compliance versus rule-judgment reliability under
-  domain QLoRA fine-tuning (172,440 formal runs across four lightweight open-weight LLMs, including a 5,040-run supervision-boundary ablation).
-notes: "Author metadata will be updated upon journal publication."
+  Text-redacted scored benchmark derivatives (172,440 formal runs across four lightweight open-weight LLMs),
+  exact prompt templates and S0/S1 loss-mask specifications, 126-item redacted standard/clause/page metadata,
+  five curated illustrative benchmark items, the 27-source A_700 training inventory and QC protocol,
+  49:7-to-30:26 polarity-balancing sensitivity reconstruction, model/hardware SHA-256 ledgers,
+  600 anonymized four-rater human blind-review labels, and a deterministic pure-CPU verification suite.
+notes: "Author metadata and Zenodo DOI to be finalized upon journal publication in Agriculture (MDPI)."

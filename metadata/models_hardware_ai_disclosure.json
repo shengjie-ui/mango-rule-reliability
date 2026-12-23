@@ -1,0 +1,46 @@
+[
+  {
+    "model": "Qwen3.5-4B",
+    "hf_id": "Qwen/Qwen3.5-4B",
+    "license": "Apache-2.0",
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "config_sha256_12": "ddc63e1c717a",
+    "tokenizer_sha256_12": "5f9e4d4901a9",
+    "train_hardware": "NVIDIA GeForce RTX 4060 Laptop GPU (8 GB VRAM, local)",
+    "peak_train_vram": "5.96 GiB",
+    "eval_hardware": "本地 RTX 4060（主 54,000 次）；消融评测本地+云端分片"
+  },
+  {
+    "model": "Qwen3.5-2B",
+    "hf_id": "Qwen/Qwen3.5-2B",
+    "license": "Apache-2.0",
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "config_sha256_12": "ed1c1723241f",
+    "tokenizer_sha256_12": "5f9e4d4901a9",
+    "train_hardware": "Kaggle Cloud NVIDIA Tesla T4 ×2 (16 GB VRAM/GPU)",
+    "peak_train_vram": "4.12 GiB",
+    "eval_hardware": "云端分片（Kaggle T4 ×2 / ModelScope）"
+  },
+  {
+    "model": "MiniCPM3-4B",
+    "hf_id": "openbmb/MiniCPM3-4B",
+    "license": "Apache-2.0 (OpenBMB)",
+    "architecture": "MiniCPM3ForCausalLM",
+    "config_sha256_12": "cf1d08cb7c18",
+    "tokenizer_sha256_12": "b00802b71a61",
+    "train_hardware": "NVIDIA GeForce RTX 4060 Laptop GPU (8 GB VRAM, local)",
+    "peak_train_vram": "3.45 GiB",
+    "eval_hardware": "本地 RTX 4060（350 批全量）"
+  },
+  {
+    "model": "Phi-3.5-mini-instruct",
+    "hf_id": "microsoft/Phi-3.5-mini-instruct",
+    "license": "MIT",
+    "architecture": "Phi3ForCausalLM",
+    "config_sha256_12": "224de4f6a15b",
+    "tokenizer_sha256_12": "9e2ae3d66819",
+    "train_hardware": "Kaggle Cloud NVIDIA Tesla T4 ×2 (16 GB VRAM/GPU)",
+    "peak_train_vram": "3.06 GiB",
+    "eval_hardware": "云端分片（Kaggle T4 ×2 / ModelScope）"
+  }
+]

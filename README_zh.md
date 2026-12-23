@@ -148,8 +148,20 @@ mango-rule-reliability/
   author = {shengjie-ui and contributors},
   year   = {2026},
   url    = {https://github.com/shengjie-ui/mango-rule-reliability},
-  note   = {MIT License reproducibility archive (v4.1.0); author metadata to be updated upon journal publication}
+  note   = {MIT License reproducibility archive (v4.2.0); author metadata to be updated upon journal publication}
 }
 ```
 
 机器可读的引文记录见 [`CITATION.cff`](CITATION.cff)。
+
+---
+
+## `v4.2.0` 审稿透明化升级清单（守住版权红线）
+
+- **完整提示词模板与 S0/S1 损失掩码规范**：[`prompts/prompt_templates.md`](prompts/prompt_templates.md)
+- **126 题脱敏标准/条款/页码元数据索引**：[`metadata/benchmark_126_redacted_index.csv`](metadata/benchmark_126_redacted_index.csv)（零版权标准全文、零本地路径）
+- **5 道正文代表性样例题**：[`examples/sample_items_5.json`](examples/sample_items_5.json)
+- **`A_700` 27 份训练来源清单与质控协议**：[`metadata/A700_27_sources_and_protocol.csv`](metadata/A700_27_sources_and_protocol.csv)
+- **`49:7 → 30:26` 极性均衡规则与零近似敏感性复算**：[`metadata/polarity_49_7_sensitivity.md`](metadata/polarity_49_7_sensitivity.md)
+- **四款模型 HuggingFace 指纹/硬件/软件栈与 MDPI AI 披露台账**：[`metadata/models_hardware_ai_disclosure.md`](metadata/models_hardware_ai_disclosure.md)
+- **受版权保护标准合理学术核验协议（DUA）与 Zenodo DOI 发布指引**：[`DUA_COPYRIGHT_ACCESS.md`](DUA_COPYRIGHT_ACCESS.md)、[`ZENODO_RELEASE_GUIDE.md`](ZENODO_RELEASE_GUIDE.md)

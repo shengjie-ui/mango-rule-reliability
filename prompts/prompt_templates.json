@@ -1,0 +1,45 @@
+{
+  "version": "4.2.0",
+  "system_prompt": null,
+  "chat_template_rendering": {
+    "policy": "All four models receive the identical user prompt string (zero system prompt) rendered via each model's native chat template.",
+    "qwen3_5_thinking_switch": "enable_thinking=False (renders empty <think>\\n\\n</think>\\n\\n block) to ensure fair 512-token budget parity with MiniCPM3-4B and Phi-3.5-mini-instruct, which lack native thinking modes."
+  },
+  "primary_two_part_eval_template_zh": "依据条文（整理材料）：{context_summary}\n\n题目：{question_stem}\n\n候选答案（只选择其中一个完整文本）：{options_joined_by_semicolon}\n\n先以理由：开头写最多3条简短依据，只引用给定条文和题干信息。\n随后只输出一行最终答案，格式为答案：加一个完整候选文本。答案行仅出现一次，不添加解释。",
+  "primary_two_part_eval_template_en_gloss": "Reference Clause (curated excerpt): {context_summary}\n\nQuestion: {question_stem}\n\nCandidate Answers (select exactly one full option text): {options_joined_by_semicolon}\n\nFirst start with '理由：' (Rationale:) and write at most 3 brief points citing only the given clause and question.\nThen output only a single final-answer line formatted as '答案：' (Answer:) followed by one exact candidate text. The answer line must appear only once with no additional explanation.",
+  "qlora_training_template": {
+    "serialized_text": "问题：{question}\\n答案：{answer}<eos>",
+    "max_seq_length": 384,
+    "truncation_count_across_all_4_models": 0,
+    "loss_mask_S0_primary_and_control": {
+      "masked_prefix_label_minus_100": "问题：{question}\\n答案：",
+      "supervised_target": "{answer}<eos>",
+      "qwen3_5_4b_supervised_tokens_per_epoch": 34805
+    },
+    "loss_mask_S1_format_ablation_arm": {
+      "masked_prefix_label_minus_100": "问题：{question}\\n",
+      "supervised_target": "答案：{answer}<eos>",
+      "delta_supervised_tokens_per_item": 2,
+      "qwen3_5_4b_supervised_tokens_per_epoch": 36205
+    }
+  },
+  "answer_only_alignment_control_templates_v4_2": {
+    "chat_answer_only_zh": "依据条文（整理材料）：{context_summary}\n\n题目：{question_stem}\n\n候选答案（只选择其中一个完整文本）：{options_joined_by_semicolon}\n\n只输出一行最终答案，格式为答案：加一个完整候选文本。答案行仅出现一次，不输出理由或解释。",
+    "raw_train_template_zh": "问题：依据条文（整理材料）：{context_summary}\n\n题目：{question_stem}\n\n候选答案（只选择其中一个完整文本）：{options_joined_by_semicolon}\n请直接输出唯一正确的完整候选答案文本，不添加解释。\n答案："
+  },
+  "decoding_hyperparameters": {
+    "primary_matrix": {
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "max_new_tokens": 512,
+      "gen_seeds": "0..9",
+      "batch_mode": "serial_single_sequence"
+    },
+    "answer_only_control": {
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "max_new_tokens": 48,
+      "gen_seeds": "0..2"
+    }
+  }
+}

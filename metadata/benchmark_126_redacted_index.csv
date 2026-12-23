@@ -1,0 +1,127 @@
+﻿item_id,source_cluster_id,tier,standard_code,standard_and_clause_ref,page_ref,domain_zh,domain_en,option_count,polarity_swapped_pre_eval
+I0001,S001,Tier B,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 3.1—3.2,5,营养与补钙,Nutrition and Calcium Supplementation,2,False
+I0002,S001,Tier B,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 7.3.1,7,营养与补钙,Nutrition and Calcium Supplementation,2,False
+I0003,S001,Tier B,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 6.1.1,6,营养与补钙,Nutrition and Calcium Supplementation,2,False
+I0004,S001,Tier B,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 5.1.3、7.3.3,"6,8",营养与补钙,Nutrition and Calcium Supplementation,4,False
+I0005,S001,Tier B,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 6.2.1、附录A 表A.1,"6,9",营养与补钙,Nutrition and Calcium Supplementation,2,False
+I0006,S001,Tier B,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 7.2.1—7.2.2,7,营养与补钙,Nutrition and Calcium Supplementation,2,False
+I0007,S001,Tier B,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 7.1.3,7,营养与补钙,Nutrition and Calcium Supplementation,2,False
+I0008,S001,Tier B,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 6.2.2,7,营养与补钙,Nutrition and Calcium Supplementation,2,True
+I0009,S001,Tier B,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 7.3.1—7.3.2,7,营养与补钙,Nutrition and Calcium Supplementation,2,False
+I0010,S002,Tier B,DB46/T 589—2023,DB46/T 589-2023 芒果寒害等级 3.6、5.1.5,"4,5",农业气象灾害,Agrometeorological Disasters,4,False
+I0011,S002,Tier B,DB46/T 589—2023,DB46/T 589-2023 芒果寒害等级 4.2 表1、6,"5,7",农业气象灾害,Agrometeorological Disasters,4,False
+I0012,S002,Tier B,DB46/T 589—2023,DB46/T 589—2023 芒果寒害等级 3.5、5.1.4,"4,5",农业气象灾害,Agrometeorological Disasters,4,False
+I0013,S002,Tier B,DB46/T 589—2023,DB46/T 589—2023 芒果寒害等级 5.2.2 表2,"6,7",农业气象灾害,Agrometeorological Disasters,4,False
+I0014,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.2.1；5.2.3；5.2.4,4,品种与分级,Varieties and Grading,2,True
+I0015,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.4.2.2；5.4.2.3,5,品种与分级,Varieties and Grading,2,True
+I0016,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 6.2 式(1),7,品种与分级,Varieties and Grading,3,False
+I0017,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.3.3.5；5.3.3.6,5,品种与分级,Varieties and Grading,2,False
+I0018,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.7 表3；7.4.2,"7,8",品种与分级,Varieties and Grading,2,False
+I0019,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.6,6,品种与分级,Varieties and Grading,2,False
+I0020,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.4.2.4,5,品种与分级,Varieties and Grading,4,False
+I0021,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.4.1.2—5.4.1.4,5,品种与分级,Varieties and Grading,2,False
+I0022,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.1.2,4,品种与分级,Varieties and Grading,2,False
+I0023,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.3.3.2,4,品种与分级,Varieties and Grading,2,False
+I0024,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.4.4.1,5,品种与分级,Varieties and Grading,4,False
+I0025,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.4.6.1、5.4.6.3,5,品种与分级,Varieties and Grading,2,False
+I0026,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.5.1,"5,6",品种与分级,Varieties and Grading,2,False
+I0027,S003,Tier B,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 7.1,8,品种与分级,Varieties and Grading,2,False
+I0028,S004,Tier B,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 5.1.1,"7,8",病虫害防控,Pest and Disease Management,2,False
+I0029,S004,Tier B,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 5.1.2,8,病虫害防控,Pest and Disease Management,2,False
+I0030,S004,Tier B,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 5.1.3,8,病虫害防控,Pest and Disease Management,2,False
+I0031,S004,Tier B,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1（虫果清除）,8,病虫害防控,Pest and Disease Management,2,False
+I0032,S004,Tier B,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1续（释放天敌）,9,病虫害防控,Pest and Disease Management,2,False
+I0033,S004,Tier B,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1（减少虫源）,8,病虫害防控,Pest and Disease Management,2,False
+I0034,S004,Tier B,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1续（黄板诱杀）,9,病虫害防控,Pest and Disease Management,3,False
+I0035,S004,Tier B,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1续（饵剂诱杀）,9,病虫害防控,Pest and Disease Management,2,False
+I0036,S004,Tier B,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1（减少虫源）,8,病虫害防控,Pest and Disease Management,2,False
+I0037,S004,Tier B,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1续（果园养鸡）,9,病虫害防控,Pest and Disease Management,3,False
+I0038,S004,Tier B,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1（套袋）,9,病虫害防控,Pest and Disease Management,2,False
+I0039,S005,Tier A,DB53/T 1275—2024,DB53/T 1275-2024 芒果种质资源圃建设及管理技术规程 5.5,7,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,False
+I0040,S005,Tier A,DB53/T 1275—2024,DB53/T 1275-2024 芒果种质资源圃建设及管理技术规程 7.2,8,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,False
+I0041,S005,Tier A,DB53/T 1275—2024,DB53/T 1275-2024 芒果种质资源圃建设及管理技术规程 6.2.2,7,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,False
+I0042,S005,Tier A,DB53/T 1275—2024,DB53/T 1275-2024 芒果种质资源圃建设及管理技术规程 附录A 表A.1 种质类型栏,9,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,False
+I0043,S005,Tier A,DB53/T 1275—2024,DB53/T 1275—2024 芒果种质资源圃建设及管理技术规程 4.1.1,5,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,False
+I0044,S005,Tier A,DB53/T 1275—2024,DB53/T 1275—2024 芒果种质资源圃建设及管理技术规程 4.1.2,5,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,True
+I0045,S005,Tier A,DB53/T 1275—2024,DB53/T 1275—2024 芒果种质资源圃建设及管理技术规程 4.1.3,6,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,False
+I0046,S005,Tier A,DB53/T 1275—2024,DB53/T 1275—2024 芒果种质资源圃建设及管理技术规程 4.2.1,6,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",4,False
+I0047,S005,Tier A,DB53/T 1275—2024,DB53/T 1275—2024 芒果种质资源圃建设及管理技术规程 4.3.2,6,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,False
+I0048,S005,Tier A,DB53/T 1275—2024,DB53/T 1275—2024 芒果种质资源圃建设及管理技术规程 5.2、5.4,"6,7",检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,False
+I0049,S006,Tier B,DB46/T 655—2024,DB46/T 655—2024 芒果花期高温热害等级 4 表1,5,农业气象灾害,Agrometeorological Disasters,2,False
+I0050,S006,Tier B,DB46/T 655—2024,DB46/T 655—2024 芒果花期高温热害等级 5.2.1 式(3),6,农业气象灾害,Agrometeorological Disasters,4,False
+I0051,S006,Tier B,DB46/T 655—2024,DB46/T 655—2024 芒果花期高温热害等级 4 表1、5.2.2 表2,"5,6,7",农业气象灾害,Agrometeorological Disasters,4,False
+I0052,S006,Tier B,DB46/T 655—2024,DB46/T 655—2024 芒果花期高温热害等级 6 式(5),7,农业气象灾害,Agrometeorological Disasters,4,False
+I0053,S007,Tier A,DB5307/T 12.1—2019,DB5307/T 12.1—2019 晚熟芒果 第1部分：栽培管理 1,3,品种与分级,Varieties and Grading,2,False
+I0054,S007,Tier A,DB5307/T 12.1—2019,DB5307/T 12.1—2019 晚熟芒果 第1部分：栽培管理 2.4.1,3,品种与分级,Varieties and Grading,2,False
+I0055,S007,Tier A,DB5307/T 12.1—2019,DB5307/T 12.1—2019 晚熟芒果 第1部分：栽培管理 4.1.1、4.1.2,5,品种与分级,Varieties and Grading,2,False
+I0056,S007,Tier A,DB5307/T 12.1—2019,DB5307/T 12.1—2019 晚熟芒果 第1部分：栽培管理 5.2.1,6,品种与分级,Varieties and Grading,2,False
+I0057,S007,Tier A,DB5307/T 12.1—2019,DB5307/T 12.1—2019 晚熟芒果 第1部分：栽培管理 6.1.3,"6,7",品种与分级,Varieties and Grading,2,False
+I0058,S007,Tier A,DB5307/T 12.2—2019,DB5307/T 12.2—2019 晚熟芒果 第2部分：病害防治方法 4.8.4、4.8.7,12,品种与分级,Varieties and Grading,2,True
+I0059,S007,Tier A,DB5307/T 12.2—2019,DB5307/T 12.2—2019 晚熟芒果 第2部分：病害防治方法 附录A A.2.1.2,15,品种与分级,Varieties and Grading,3,False
+I0060,S007,Tier A,DB5307/T 12.3—2019,DB5307/T 12.3—2019 晚熟芒果 第3部分：虫害防治方法 3.2.1,23,品种与分级,Varieties and Grading,2,False
+I0061,S008,Tier A,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 5.1,6,加工与检测,Processing and Analytical Testing,2,False
+I0062,S008,Tier A,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 4.1,5,加工与检测,Processing and Analytical Testing,2,False
+I0063,S008,Tier A,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 5.2.1、5.2.5,6,加工与检测,Processing and Analytical Testing,2,False
+I0064,S008,Tier A,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 5.2.8,7,加工与检测,Processing and Analytical Testing,2,False
+I0065,S008,Tier A,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 5.2.9,7,加工与检测,Processing and Analytical Testing,2,False
+I0066,S008,Tier A,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 5.2.10,7,加工与检测,Processing and Analytical Testing,2,False
+I0067,S008,Tier A,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 8.1,7,加工与检测,Processing and Analytical Testing,2,False
+I0068,S008,Tier A,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 8.2,7,加工与检测,Processing and Analytical Testing,2,False
+I0069,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 5.2.1,4,栽培与果园管理,Cultivation and Orchard Management,2,False
+I0070,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 5.3.1,4,栽培与果园管理,Cultivation and Orchard Management,4,False
+I0071,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 5.4.1,4,栽培与果园管理,Cultivation and Orchard Management,3,False
+I0072,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 6.3,5,栽培与果园管理,Cultivation and Orchard Management,2,False
+I0073,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 6.1,5,栽培与果园管理,Cultivation and Orchard Management,2,False
+I0074,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 7.1,5,栽培与果园管理,Cultivation and Orchard Management,2,False
+I0075,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 7.3.2.3—7.3.2.4,6,栽培与果园管理,Cultivation and Orchard Management,2,False
+I0076,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 4.1,3,栽培与果园管理,Cultivation and Orchard Management,2,False
+I0077,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 4.2.1.1,3,栽培与果园管理,Cultivation and Orchard Management,2,False
+I0078,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 5.3.2,4,栽培与果园管理,Cultivation and Orchard Management,2,False
+I0079,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 5.5,5,栽培与果园管理,Cultivation and Orchard Management,4,False
+I0080,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 7.2.3,6,栽培与果园管理,Cultivation and Orchard Management,2,False
+I0081,S009,Tier B,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 9.2.5、9.4,7,栽培与果园管理,Cultivation and Orchard Management,2,False
+I0082,S010,Tier B,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）一、2 覆盖,4,农业气象灾害,Agrometeorological Disasters,2,False
+I0083,S010,Tier B,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）二、4 受害树的处理,5,农业气象灾害,Agrometeorological Disasters,2,False
+I0084,S010,Tier B,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）二、4 表1,6,农业气象灾害,Agrometeorological Disasters,4,False
+I0085,S010,Tier B,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）五、1 严格选地址,"7,8",农业气象灾害,Agrometeorological Disasters,2,True
+I0086,S010,Tier B,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）一、1 叶面喷肥（药）保护,3,农业气象灾害,Agrometeorological Disasters,2,False
+I0087,S010,Tier B,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）四、(二),7,农业气象灾害,Agrometeorological Disasters,2,False
+I0088,S010,Tier B,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）五、3,8,农业气象灾害,Agrometeorological Disasters,2,False
+I0089,S011,Tier A,GB/T 36856—2018,GB/T 36856—2018 芒果苗木产地检疫规程 4.2,4,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,True
+I0090,S011,Tier A,GB/T 36856—2018,GB/T 36856—2018 芒果苗木产地检疫规程 6.1.1,4,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,True
+I0091,S011,Tier A,GB/T 36856—2018,GB/T 36856—2018 芒果苗木产地检疫规程 8.1、附录E 表E.1,"4,5,10",检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,True
+I0092,S011,Tier A,GB/T 36856—2018,GB/T 36856—2018 芒果苗木产地检疫规程 9,5,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,False
+I0093,S011,Tier A,GB/T 36856—2018,GB/T 36856—2018 芒果苗木产地检疫规程 附录B B.2.2,7,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",3,False
+I0094,S011,Tier A,GB/T 36856—2018,GB/T 36856—2018 芒果苗木产地检疫规程 附录B B.4.4,7,检疫与种质育苗,"Quarantine, Germplasm, and Nursery",2,True
+I0095,S012,Tier A,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 5.1、5.2、5.3,"4,5",栽培与果园管理,Cultivation and Orchard Management,2,True
+I0096,S012,Tier A,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 6.1.2,5,栽培与果园管理,Cultivation and Orchard Management,2,True
+I0097,S012,Tier A,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 6.2,5,栽培与果园管理,Cultivation and Orchard Management,2,True
+I0098,S012,Tier A,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 6.3.2,5,栽培与果园管理,Cultivation and Orchard Management,2,False
+I0099,S012,Tier A,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 6.3.3,5,栽培与果园管理,Cultivation and Orchard Management,3,False
+I0100,S012,Tier A,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 6.3.4.2,5,栽培与果园管理,Cultivation and Orchard Management,2,True
+I0101,S012,Tier A,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 7.3,6,栽培与果园管理,Cultivation and Orchard Management,2,True
+I0102,S012,Tier A,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 附录A 表A.1,7,栽培与果园管理,Cultivation and Orchard Management,2,True
+I0103,S013,Tier A,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 4、附录A,"6,11",品种与分级,Varieties and Grading,2,True
+I0104,S013,Tier A,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 5.4.2,7,品种与分级,Varieties and Grading,2,True
+I0105,S013,Tier A,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 6.3 表1,7,品种与分级,Varieties and Grading,3,False
+I0106,S013,Tier A,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 6.4.1—6.4.3,"7,8",品种与分级,Varieties and Grading,2,False
+I0107,S013,Tier A,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 6.5 表2、附录B B.3,"8,12",品种与分级,Varieties and Grading,3,False
+I0108,S013,Tier A,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 8.2、8.4,9,品种与分级,Varieties and Grading,2,False
+I0109,S013,Tier A,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 6.5 表2,8,品种与分级,Varieties and Grading,2,False
+I0110,S013,Tier A,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 9.1,9,品种与分级,Varieties and Grading,2,False
+I0111,S013,Tier A,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 8.1,9,品种与分级,Varieties and Grading,2,False
+I0112,S014,Tier B,DB46/T 699—2025,DB46/T 699-2025 芒果蓟马绿色防控技术规程 附录D 表D.1,11,病虫害防控,Pest and Disease Management,2,False
+I0113,S014,Tier B,DB46/T 699—2025,DB46/T 699-2025 芒果蓟马绿色防控技术规程 7.2、7.4.1,6,病虫害防控,Pest and Disease Management,2,False
+I0114,S014,Tier B,DB46/T 699—2025,DB46/T 699—2025 芒果蓟马绿色防控技术规程 附录C 图C.1,10,病虫害防控,Pest and Disease Management,2,False
+I0115,S014,Tier B,DB46/T 699—2025,DB46/T 699—2025 芒果蓟马绿色防控技术规程 附录A 表A.1,8,病虫害防控,Pest and Disease Management,3,False
+I0116,S014,Tier B,DB46/T 699—2025,DB46/T 699—2025 芒果蓟马绿色防控技术规程 8 防控档案,7,病虫害防控,Pest and Disease Management,2,False
+I0117,S014,Tier B,DB46/T 699—2025,DB46/T 699—2025 芒果蓟马绿色防控技术规程 附录B B.1,9,病虫害防控,Pest and Disease Management,2,False
+I0118,S014,Tier B,DB46/T 699—2025,DB46/T 699—2025 芒果蓟马绿色防控技术规程 7.2、附录B B.1,"6,9",病虫害防控,Pest and Disease Management,2,False
+I0119,S015,Tier A,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 3.1.1、3.2.2,5,病虫害防控,Pest and Disease Management,2,True
+I0120,S015,Tier A,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 3.3.2,"5,6",病虫害防控,Pest and Disease Management,2,False
+I0121,S015,Tier A,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 4.2.1,6,病虫害防控,Pest and Disease Management,4,False
+I0122,S015,Tier A,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 4.2.1,6,病虫害防控,Pest and Disease Management,5,False
+I0123,S015,Tier A,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 4.2.1,6,病虫害防控,Pest and Disease Management,5,False
+I0124,S015,Tier A,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 4.2.2,"6,7",病虫害防控,Pest and Disease Management,2,False
+I0125,S015,Tier A,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 4.2.3,7,病虫害防控,Pest and Disease Management,4,False
+I0126,S015,Tier A,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 4.3,7,病虫害防控,Pest and Disease Management,5,False

@@ -9,3 +9,15 @@ The format-ablation file has 5,040 rows (2,520 per arm). Each row carries the ar
 The weighted audit includes sampling strata, selection probabilities, inclusion weights, the stateless estimator and exact expected domain estimates. Quote/evidence text is withheld. Scores and labels can be numerically replayed, but their semantic judgments cannot be independently verified from these derivatives alone.
 
 No third-party standard PDFs or model weights are distributed. The MIT code/data license covers only original material present in this repository, not excluded copyrighted standards. Any downstream use must respect the rights attached to independently obtained source materials.
+
+---
+
+## Additions in `v4.2.0` (MDPI *Agriculture* Revision Transparency Upgrade)
+
+- `prompts/prompt_templates.{md,json}`: Exact verbatim two-part evaluation prompt, QLoRA training template (`S0` vs. `S1` 2-token loss-mask boundary), zero-retraining answer-only control prompts, and `enable_thinking=False` rendering rules.
+- `metadata/benchmark_126_redacted_index.{csv,jsonl}`: Complete `126`-item redacted index (`I0001–I0126`, `S001–S015`, Tier A/B, standard code, clause reference, page reference, agronomy domain, option count, pre-eval polarity-swap flag) with zero copyrighted full text or local paths.
+- `examples/sample_items_5.json`: Five curated representative manuscript items (`CAND-CH-04`, `CAND-CJ-02`, `CAND-CJ3-03`, `CAND-TH3-01`, `CAND-CA-01`) illustrating the exact closed-set schema.
+- `metadata/A700_27_sources_and_protocol.{md,csv,json}`: Complete 27-source classification inventory and construction/QC protocol for `A_700` (without redistributing raw QA texts or PDFs).
+- `metadata/polarity_49_7_sensitivity.{md,json}`: Pre-evaluation `49:7 → 30:26` 1-to-1 stem-swap provenance and exact zero-approximation `49:7` sensitivity reconstruction across all 4 models × 3 learning rates (`12/12` direction & significance invariant).
+- `metadata/models_hardware_ai_disclosure.{md,json}`: Exact HuggingFace repo IDs, licenses, `config.json`/`tokenizer.json` SHA-256 prefixes, hardware/software stack, and MDPI Generative AI disclosure ledger.
+- `DUA_COPYRIGHT_ACCESS.md`: Formal copyright-compliant academic verification request policy (DUA).

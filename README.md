@@ -11,7 +11,7 @@
 [![Human Blind Review](https://img.shields.io/badge/Human%20Review-600%20Annotations%20(%CE%BA%3D0.84)-purple.svg)](#human-blind-review-reliability)
 [![Replay](https://img.shields.io/badge/CPU%20Replay-Zero%20GPU%20Required-brightgreen.svg)](#quick-start-zero-gpu-replay)
 
-[English](README.md) | [简体中文](README_zh.md) | [Release Scope & Privacy](RELEASE_SCOPE.md)
+[English](README.md) | [简体中文](README_zh.md) | [Release Scope & Privacy](RELEASE_SCOPE.md) | [Prompt Templates](prompts/prompt_templates.md) | [126-Item Index](metadata/benchmark_126_redacted_index.csv) | [DUA & Copyright](DUA_COPYRIGHT_ACCESS.md)
 
 </div>
 
@@ -148,8 +148,20 @@ If you use this diagnostic framework, parser, or scored benchmark derivatives, p
   author = {shengjie-ui and contributors},
   year   = {2026},
   url    = {https://github.com/shengjie-ui/mango-rule-reliability},
-  note   = {MIT License reproducibility archive (v4.1.0); author metadata to be updated upon journal publication}
+  note   = {MIT License reproducibility archive (v4.2.0); author metadata to be updated upon journal publication}
 }
 ```
 
 A machine-readable record is also available in [`CITATION.cff`](CITATION.cff).
+
+---
+
+## What's New in `v4.2.0`
+
+- **Exact Prompts & Loss-Mask Specs**: [`prompts/prompt_templates.md`](prompts/prompt_templates.md) & [`prompt_templates.json`](prompts/prompt_templates.json)
+- **Redacted 126-Item Standard/Clause/Page Index**: [`metadata/benchmark_126_redacted_index.csv`](metadata/benchmark_126_redacted_index.csv) & `.jsonl` (zero copyrighted full texts)
+- **5 Curated Illustrative Benchmark Items**: [`examples/sample_items_5.json`](examples/sample_items_5.json)
+- **`A_700` 27-Source Inventory & QC Protocol**: [`metadata/A700_27_sources_and_protocol.csv`](metadata/A700_27_sources_and_protocol.csv)
+- **`49:7 → 30:26` Polarity Sensitivity Reconstruction**: [`metadata/polarity_49_7_sensitivity.md`](metadata/polarity_49_7_sensitivity.md)
+- **Model SHA-256 Fingerprints, Hardware & MDPI AI Disclosure**: [`metadata/models_hardware_ai_disclosure.md`](metadata/models_hardware_ai_disclosure.md)
+- **Copyright-Compliant Academic Verification (DUA) & Zenodo Guide**: [`DUA_COPYRIGHT_ACCESS.md`](DUA_COPYRIGHT_ACCESS.md), [`ZENODO_RELEASE_GUIDE.md`](ZENODO_RELEASE_GUIDE.md)

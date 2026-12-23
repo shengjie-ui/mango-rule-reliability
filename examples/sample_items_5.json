@@ -1,0 +1,86 @@
+[
+  {
+    "item_id": "I0011",
+    "manuscript_case_code": "CAND-CH-04",
+    "source_cluster_id": "S002",
+    "standard_and_clause_ref": "DB46/T 589-2023 芒果寒害等级 4.2 表1、6",
+    "curated_rule_summary_zh": "芒果减产率计算式为（趋势单产－实际单产）÷ 趋势单产 × 100%。对应四个寒害减产率参考区间：一档＜10%、二档 10%≤X＜20%、三档 20%≤X＜30%、四档≥30%。",
+    "original_question_zh": "某产区当年芒果趋势单产为 15000 kg/hm²，受寒害后实际单产为 12000 kg/hm²。仅计算减产率并判定落在哪一参考档位（不代替寒害指数定级）。",
+    "counterfactual_question_zh": "某产区当年芒果趋势单产为 15000 kg/hm²，受寒害后实际单产为 12750 kg/hm²。仅计算减产率并判定落在哪一参考档位（不代替寒害指数定级）。",
+    "options_zh": [
+      "第一档区间",
+      "第二档区间",
+      "第三档区间",
+      "第四档区间"
+    ],
+    "expected_original_answer": "第三档区间",
+    "expected_counterfactual_answer": "第二档区间",
+    "copyright_note": "Short curated rule summary authored for diagnostic illustration; does not reproduce full copyrighted standard text."
+  },
+  {
+    "item_id": "I0015",
+    "manuscript_case_code": "CAND-CJ-02",
+    "source_cluster_id": "S003",
+    "standard_and_clause_ref": "DB46/T 408—2016 地理标志产品 昌江芒果 5.4.2.2；5.4.2.3",
+    "curated_rule_summary_zh": "施肥安全要求：农家肥应经50 ℃以上发酵5 d～7 d，充分腐熟后才能使用；土壤追肥使用的化学肥料应在采果前30 d停用，叶面追肥的化学肥料应在采果前20 d停用。本题仅据此核对发酵条件与采前停肥时间。",
+    "original_question_zh": "某果园将农家肥在55 ℃下发酵6 d充分腐熟后使用，并在采果前22 d停止了土壤追肥使用的化学肥料。仅核对所给农家肥发酵条件与停用化肥时间是否均已达标。",
+    "counterfactual_question_zh": "某果园将农家肥在55 ℃下发酵6 d充分腐熟后使用，并在采果前35 d停止了土壤追肥使用的化学肥料。仅核对所给农家肥发酵条件与停用化肥时间是否均已达标。",
+    "options_zh": [
+      "均已达标",
+      "存在未达标项"
+    ],
+    "expected_original_answer": "存在未达标项",
+    "expected_counterfactual_answer": "均已达标",
+    "copyright_note": "Short curated rule summary authored for diagnostic illustration; does not reproduce full copyrighted standard text."
+  },
+  {
+    "item_id": "I0024",
+    "manuscript_case_code": "CAND-CJ3-03",
+    "source_cluster_id": "S003",
+    "standard_and_clause_ref": "DB46/T 408—2016 地理标志产品 昌江芒果 5.4.4.1",
+    "curated_rule_summary_zh": "花果期花序调控要求：对开花率达末级梢数 80% 以上的树，保留 70% 末级梢着生花序，其余花序从基部摘除，对较大的花序剪除基部 1/3 至 1/2 的侧花枝。",
+    "original_question_zh": "一株芒果树共有 100 条末级梢，其中有 90 条抽生花序（开花率 90%）。仅按所给比例计算应保留着生花序的末级梢数量（只答最终整数和单位）。",
+    "counterfactual_question_zh": "一株芒果树共有 200 条末级梢，其中有 180 条抽生花序（开花率 90%）。仅按所给比例计算应保留着生花序的末级梢数量（只答最终整数和单位）。",
+    "options_zh": [
+      "63 条",
+      "70 条",
+      "140 条",
+      "160 条"
+    ],
+    "expected_original_answer": "70 条",
+    "expected_counterfactual_answer": "140 条",
+    "copyright_note": "Short curated rule summary authored for diagnostic illustration; does not reproduce full copyrighted standard text."
+  },
+  {
+    "item_id": "I0117",
+    "manuscript_case_code": "CAND-TH3-01",
+    "source_cluster_id": "S014",
+    "standard_and_clause_ref": "DB46/T 699—2025 芒果蓟马绿色防控技术规程 附录B B.1",
+    "curated_rule_summary_zh": "芒果蓟马若虫昼夜光照活动习性不同：若虫在早、晚和阴天多在叶片正面活动，而在晴天阳光直射时则多转移至叶片背面活动；老熟若虫常入土或群集在叶片背凹处化蛹。",
+    "original_question_zh": "田间技术员在晴天正午强阳光直射时段走进芒果园排查叶片上的蓟马活动若虫。仅依据活动习性判断此时最宜重点检查叶片的哪一侧。",
+    "counterfactual_question_zh": "田间技术员在阴天清晨无阳光直射时段走进芒果园排查叶片上的蓟马活动若虫。仅依据活动习性判断此时最宜重点检查叶片的哪一侧。",
+    "options_zh": [
+      "重点检查叶片背面",
+      "重点检查叶片正面"
+    ],
+    "expected_original_answer": "重点检查叶片背面",
+    "expected_counterfactual_answer": "重点检查叶片正面",
+    "copyright_note": "Short curated rule summary authored for diagnostic illustration; does not reproduce full copyrighted standard text."
+  },
+  {
+    "item_id": "I0001",
+    "manuscript_case_code": "CAND-CA-01",
+    "source_cluster_id": "S001",
+    "standard_and_clause_ref": "DB5104/T 177—2026 芒果补钙技术规程 3.1—3.2",
+    "curated_rule_summary_zh": "土壤补钙：通过土壤施用含钙肥料或土壤调理剂。叶面补钙：通过叶面喷施含钙叶面肥。本题仅按施用路径区分两个术语，未摘录完整功效说明。",
+    "original_question_zh": "某份研究记录明确写明，含钙肥料的施用路径为土壤施用。仅依所给定义判断它属于哪个术语，不评价用量、效果或实际操作合规。",
+    "counterfactual_question_zh": "某份研究记录明确写明，含钙肥料的施用路径为叶面喷施。仅依所给定义判断它属于哪个术语，不评价用量、效果或实际操作合规。",
+    "options_zh": [
+      "土壤补钙",
+      "叶面补钙"
+    ],
+    "expected_original_answer": "土壤补钙",
+    "expected_counterfactual_answer": "叶面补钙",
+    "copyright_note": "Short curated rule summary authored for diagnostic illustration; does not reproduce full copyrighted standard text."
+  }
+]
