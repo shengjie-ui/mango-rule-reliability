@@ -21,3 +21,11 @@ No third-party standard PDFs or model weights are distributed. The MIT code/data
 - `metadata/polarity_49_7_sensitivity.{md,json}`: Pre-evaluation `49:7 → 30:26` 1-to-1 stem-swap provenance and exact zero-approximation `49:7` sensitivity reconstruction across all 4 models × 3 learning rates (`12/12` direction & significance invariant).
 - `metadata/models_hardware_ai_disclosure.{md,json}`: Exact HuggingFace repo IDs, licenses, `config.json`/`tokenizer.json` SHA-256 prefixes, hardware/software stack, and MDPI Generative AI disclosure ledger.
 - `DUA_COPYRIGHT_ACCESS.md`: Formal copyright-compliant academic verification request policy (DUA).
+
+---
+
+## Additions in `v4.4.0` (Deterministic Greedy, Format Decoupling & Native Chat-Template Controls)
+
+- `extended_results/task03_v30_greedy_decoupling_chat_scored.jsonl.gz`: De-identified per-run records for all **2,520** deterministic `T = 0` runs on an 8 GB RTX 4060 GPU (total study archive: **188,064** controlled runs = `172,440` primary + `10,584` answer-only + `2,520` 2B S0/S1 + `2,520` v3.0 greedy/decoupling/chat-template controls).
+- `extended_results/task03_v30_greedy_decoupling_chat_summary.json`, `task03_v30_greedy_decoupling_chat_report.md`, and `replay_task03_v30.py`: Full numerical summary, native chat-template `Qwen3.5-2B` (`lr=2e-4`) training receipt metadata, and offline pure-CPU verifier.
+- `assets/fig0_graphical_abstract.png` & `extended_results/figures/Fig5_s0_s1_cross_scale_v30.png`: Updated `v3.0` Graphical Abstract and 4-panel cross-scale (`4B` vs. `2B`) S0/S1 figure.

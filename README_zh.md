@@ -7,7 +7,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements-replay.txt)
-[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-172%2C440-orange.svg)](#关键发现)
+[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-188%2C064-orange.svg)](#关键发现)
 [![Human Blind Review](https://img.shields.io/badge/Human%20Review-600%20Annotations%20(%CE%BA%3D0.84)-purple.svg)](#人工盲审信度)
 [![Replay](https://img.shields.io/badge/CPU%20Replay-Zero%20GPU%20Required-brightgreen.svg)](#快速开始零-gpu-复算)
 
@@ -165,3 +165,10 @@ mango-rule-reliability/
 - **`49:7 → 30:26` 极性均衡规则与零近似敏感性复算**：[`metadata/polarity_49_7_sensitivity.md`](metadata/polarity_49_7_sensitivity.md)
 - **四款模型 HuggingFace 指纹/硬件/软件栈与 MDPI AI 披露台账**：[`metadata/models_hardware_ai_disclosure.md`](metadata/models_hardware_ai_disclosure.md)
 - **受版权保护标准合理学术核验协议（DUA）与 Zenodo DOI 发布指引**：[`DUA_COPYRIGHT_ACCESS.md`](DUA_COPYRIGHT_ACCESS.md)、[`ZENODO_RELEASE_GUIDE.md`](ZENODO_RELEASE_GUIDE.md)
+
+---
+
+## `v4.4.0` 更新说明
+
+- 新增 **`extended_results/task03_v30_greedy_decoupling_chat_*`**（2,520 条单卡 8 GB RTX 4060 `T = 0` 贪心验证记录；全归档合计 **188,064** 条）：包含显存/延迟实测、零重训两步格式解耦闭集选择（100% 可解析；Qwen3.5-4B 基座 **96.83%**）、跨家族 `MiniCPM3-4B` 仅答对照及原生对话模板微调对照（`Qwen3.5-4B 1e-5` 与 `Qwen3.5-2B 2e-4`）。
+- 纯 CPU 离线复核：`python -B extended_results/replay_task03_v30.py`。
