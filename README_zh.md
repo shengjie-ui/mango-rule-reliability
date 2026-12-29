@@ -7,7 +7,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements-replay.txt)
-[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-188%2C064-orange.svg)](#关键发现)
+[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-189%2C954-orange.svg)](#关键发现)
 [![Human Blind Review](https://img.shields.io/badge/Human%20Review-600%20Annotations%20(%CE%BA%3D0.84)-purple.svg)](#人工盲审信度)
 [![Replay](https://img.shields.io/badge/CPU%20Replay-Zero%20GPU%20Required-brightgreen.svg)](#快速开始零-gpu-复算)
 
@@ -172,3 +172,10 @@ mango-rule-reliability/
 
 - 新增 **`extended_results/task03_v30_greedy_decoupling_chat_*`**（2,520 条单卡 8 GB RTX 4060 `T = 0` 贪心验证记录；全归档合计 **188,064** 条）：包含显存/延迟实测、零重训两步格式解耦闭集选择（100% 可解析；Qwen3.5-4B 基座 **96.83%**）、跨家族 `MiniCPM3-4B` 仅答对照及原生对话模板微调对照（`Qwen3.5-4B 1e-5` 与 `Qwen3.5-2B 2e-4`）。
 - 纯 CPU 离线复核：`python -B extended_results/replay_task03_v30.py`。
+
+---
+
+## `v4.5.0` 更新说明
+
+- 新增 **`extended_results/task04_v31_*`**（1,890 条 126 题正式集 + 432 条独立开发集早停 `T = 0` 记录；全归档累计 **189,954** 条受控运行）：含闭卷隐藏条文对照、三模型任务与格式对齐正向对照（`TA-184`，9 份零重叠外部标准 + Epoch 1–3 早停）、`4B/2B` 原生对话模板 `A_700 2e-4` 对照、126 题正式集农艺错判普查及 `G = 15` BCa/Cluster-*t*/Wilcoxon 稳健性表。
+- 纯 CPU 离线复核：`python -B extended_results/replay_task04_v31.py`。

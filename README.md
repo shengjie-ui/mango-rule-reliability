@@ -7,7 +7,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements-replay.txt)
-[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-188%2C064-orange.svg)](#key-findings)
+[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-189%2C954-orange.svg)](#key-findings)
 [![Human Blind Review](https://img.shields.io/badge/Human%20Review-600%20Annotations%20(%CE%BA%3D0.84)-purple.svg)](#human-blind-review-reliability)
 [![Replay](https://img.shields.io/badge/CPU%20Replay-Zero%20GPU%20Required-brightgreen.svg)](#quick-start-zero-gpu-replay)
 
@@ -177,3 +177,10 @@ Starting in **v4.3.0**, all extended tables, supplementary control summaries (`T
 
 - Added **`extended_results/task03_v30_greedy_decoupling_chat_*`** (2,520 deterministic `T = 0` runs on a single 8 GB RTX 4060; total archived runs: **188,064**): 8 GB VRAM/latency profiling, zero-retraining two-step constrained closed-set option selection (100% parseable; Qwen3.5-4B Base **96.83%**), cross-family `MiniCPM3-4B` `chat_answer_only`, and native chat-template SFT controls (`Qwen3.5-4B` `1e-5` & `Qwen3.5-2B` `2e-4`).
 - Verify offline with `python -B extended_results/replay_task03_v30.py`.
+
+---
+
+## What's New in `v4.5.0`
+
+- Added **`extended_results/task04_v31_*`** (1,890 formal + 432 isolated-dev `T = 0` runs on RTX 4060; cumulative formal/control archive: **189,954** runs): Closed-Book clause-withheld controls, 3-model Task- & Format-Aligned Positive Control (`TA-184`, 9 zero-overlap standards, Epoch 1–3 early stopping), 4B/2B native chat-template `A_700` `2e-4` controls, formal 126-item agronomic error census, and `G = 15` BCa/cluster-*t*/Wilcoxon robustness.
+- Verify offline with `python -B extended_results/replay_task04_v31.py`.

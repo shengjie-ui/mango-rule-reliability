@@ -29,3 +29,12 @@ No third-party standard PDFs or model weights are distributed. The MIT code/data
 - `extended_results/task03_v30_greedy_decoupling_chat_scored.jsonl.gz`: De-identified per-run records for all **2,520** deterministic `T = 0` runs on an 8 GB RTX 4060 GPU (total study archive: **188,064** controlled runs = `172,440` primary + `10,584` answer-only + `2,520` 2B S0/S1 + `2,520` v3.0 greedy/decoupling/chat-template controls).
 - `extended_results/task03_v30_greedy_decoupling_chat_summary.json`, `task03_v30_greedy_decoupling_chat_report.md`, and `replay_task03_v30.py`: Full numerical summary, native chat-template `Qwen3.5-2B` (`lr=2e-4`) training receipt metadata, and offline pure-CPU verifier.
 - `assets/fig0_graphical_abstract.png` & `extended_results/figures/Fig5_s0_s1_cross_scale_v30.png`: Updated `v3.0` Graphical Abstract and 4-panel cross-scale (`4B` vs. `2B`) S0/S1 figure.
+
+---
+
+## Additions in `v4.5.0` (4-Step Controlled Intervention Ladder: Positive Control, Early Stopping & Closed-Book Controls)
+
+- `extended_results/task04_v31_positive_chat_closedbook_scored.jsonl.gz`: De-identified per-run records for **2,322** additional RTX 4060 deterministic `T = 0` runs (`1,890` formal 126-item runs + `432` 24-item isolated-dev early-stopping runs; cumulative formal/control archive: **189,954** runs).
+- `extended_results/task04_v31_positive_chat_closedbook_summary.json` & `replay_task04_v31.py`: Complete summary metrics, zero-overlap `TA-184` (9 external standards) & `dev-24` (5 held-out standards) provenance manifest, Epoch 1–3 early-stopping trajectories, and offline CPU verifier.
+- `extended_results/task04_v31_formal_agronomy_and_G15_stats.json`: Full 126-item locked formal parseable agronomic error census (`4,450 / 21,288 = 20.90%`) and finite-cluster `G = 15` BCa, Cluster-*t*, Wilcoxon, and non-superiority/TOST tables.
+- Updated `assets/fig0_graphical_abstract.png` (`v3.1`), `extended_results/figures/Fig1_architecture_v31.png`, and `extended_results/figures/FigS1_benchmark_training_v31.png`.
