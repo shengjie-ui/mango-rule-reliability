@@ -47,3 +47,11 @@ No third-party standard PDFs or model weights are distributed. The MIT code/data
 - `metadata/benchmark_126_agronomic_operations.csv`: Complete clause-level reclassification of all `N = 126` formal items (`I0001–I0126`) across the seven actual mango agronomic operations (`28, 25, 19, 16, 15, 15, 8`).
 - `extended_results/replay_task05_v32.py`: Offline pure-CPU verifier (`python -B extended_results/replay_task05_v32.py`).
 - Updated `assets/fig0_graphical_abstract.png` (`v3.2`) and `extended_results/figures/Fig{1,4,S1,S2}_*_v32.png`.
+
+---
+
+## Additions in `v4.7.0` (2-Seed `TA-184` Positive Control, `S2` Full-Delimiter Unmasking, Stage 1–2 Consistency & Standard Validity Audit)
+
+- `extended_results/task06_v33_ta184_seed2026_and_s2_unmasked_scored.jsonl.gz` & `task06_v33_ta184_seed2026_and_s2_unmasked_summary.json`: De-identified per-run records for **846** additional RTX 4060 deterministic `T = 0` runs (`630` formal 126-item runs + `216` 24-item isolated-dev runs; cumulative archive: **191,718** formal/control runs + **720** isolated-dev early-stopping runs across all 9 fine-tuned trajectories + 3 Base), paired `G = 15` `2-seed TA-184 vs. 2-shot` significance tests, Stage 1–2 `L3` verdict consistency audit, weighted Hoeffding (1963, Theorem 2) proof metadata, and official Dec-2026 standard validity status.
+- `extended_results/replay_task06_v33.py`: Offline pure-CPU verifier (`python -B extended_results/replay_task06_v33.py`).
+- Updated `metadata/benchmark_126_agronomic_operations.csv` (adding Dec-2026 validity status and `OP4` commercial orchard IPM vs. `GB/T 17980.98` trial sub-roles), `assets/fig0_graphical_abstract.png` (`v3.3`), and `extended_results/figures/Fig{1,4,S1,S2}_*_v33.png`.

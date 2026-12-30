@@ -71,3 +71,14 @@ input_ids = (prompt_ids + answer_ids)[:384]
 labels    = ([-100] * len(prompt_ids) + answer_ids)[:384]
 attention_mask = [1] * len(input_ids)
 ```
+
+---
+
+## 5. `S2` Full 3-Token Delimiter Unmasking & Two-Step Closed-Set Option Scoring (`v4.7.0`)
+
+- **`S0` vs. `S1` vs. `S2` Input-Identical Token Split (`700/700` identical `input_ids`)**:
+  - `S0` (`0/3` delimiter tokens supervised): `labels = [-100] * len(tok("问题：" + q + "\n答案：")) + tok(a + eos)`
+  - `S1` (`2/3` delimiter tokens supervised, `\n` masked): `labels = [-100] * len(tok("问题：" + q + "\n")) + tok("答案：" + a + eos)`
+  - `S2` (`3/3` delimiter tokens supervised, full `\n答案：` unmasked): `labels = [-100] * len(tok("问题：" + q)) + tok("\n答案：" + a + eos)`
+- **Step 4 Two-Step Closed-Set Option Scoring (`T = 0.0`)**:
+  - Stage 1 generates an unconstrained rationale (`do_sample = False, max_new_tokens = 256`), strips from the first `r"答案[:：]"` match onward (`600`-char cap), appends `"\n答案："`, and selects `argmax_c (1 / |c_BPE|) * sum_{t=1}^{|c_BPE|} log P(c_t | prefix, c_{<t})`, where `|c_BPE|` is the candidate's exact BPE token count including `<eos>`.

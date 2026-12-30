@@ -1,8 +1,8 @@
-cff-version: 4.6.0
+cff-version: 4.7.0
 title: "Format versus Content: Reliability and Output Failure Modes of Domain-Fine-Tuned Small Language Models on Chinese Mango Agronomy Standards"
 message: "If you use this repository, the diagnostic framework, prompt templates, or scored benchmark derivatives, please cite it as below."
 type: software
-version: 4.6.0
+version: 4.7.0
 date-released: "2026-12-30"
 license: MIT
 repository-code: "https://github.com/shengjie-ui/mango-rule-reliability"
@@ -21,7 +21,7 @@ keywords:
   - qlora
   - reproducibility
 abstract: >-
-  Text-redacted scored benchmark derivatives (191,088 controlled runs across four lightweight open-weight LLMs),
+  Text-redacted scored benchmark derivatives (191,718 controlled runs across four lightweight open-weight LLMs),
   exact prompt templates and S0/S1 loss-mask specifications, 126-item redacted standard/clause/page metadata,
   five curated illustrative benchmark items, the 27-source A_700 training inventory and QC protocol,
   49:7-to-30:26 polarity-balancing sensitivity reconstruction, model/hardware SHA-256 ledgers,
