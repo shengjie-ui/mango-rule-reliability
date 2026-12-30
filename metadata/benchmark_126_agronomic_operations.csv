@@ -1,0 +1,127 @@
+item_id,source_cluster_id,standard_code,clause_ref,agronomic_operation_key,agronomic_operation_en,agronomic_operation_zh
+I0001,S001,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 3.1—3.2,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0002,S001,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 7.3.1,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0003,S001,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 6.1.1,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0004,S001,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 5.1.3、7.3.3,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0005,S001,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 6.2.1、附录A 表A.1,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0006,S001,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 7.2.1—7.2.2,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0007,S001,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 7.1.3,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0008,S001,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 6.2.2,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0009,S001,DB5104/T 177—2026,DB5104/T 177—2026 芒果补钙技术规程 7.3.1—7.3.2,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0010,S002,DB46/T 589—2023,DB46/T 589-2023 芒果寒害等级 3.6、5.1.5,OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0011,S002,DB46/T 589—2023,DB46/T 589-2023 芒果寒害等级 4.2 表1、6,OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0012,S002,DB46/T 589—2023,DB46/T 589—2023 芒果寒害等级 3.5、5.1.4,OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0013,S002,DB46/T 589—2023,DB46/T 589—2023 芒果寒害等级 5.2.2 表2,OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0014,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.2.1；5.2.3；5.2.4,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0015,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.4.2.2；5.4.2.3,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0016,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 6.2 式(1),OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0017,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.3.3.5；5.3.3.6,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0018,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.7 表3；7.4.2,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0019,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.6,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0020,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.4.2.4,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0021,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.4.1.2—5.4.1.4,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0022,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.1.2,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0023,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.3.3.2,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0024,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.4.4.1,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0025,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.4.6.1、5.4.6.3,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0026,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 5.5.1,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0027,S003,DB46/T 408—2016,DB46/T 408—2016 地理标志产品 昌江芒果 7.1,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0028,S004,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 5.1.1,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0029,S004,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 5.1.2,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0030,S004,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 5.1.3,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0031,S004,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1（虫果清除）,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0032,S004,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1续（释放天敌）,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0033,S004,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1（减少虫源）,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0034,S004,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1续（黄板诱杀）,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0035,S004,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1续（饵剂诱杀）,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0036,S004,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1（减少虫源）,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0037,S004,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1续（果园养鸡）,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0038,S004,DB45/T 2756.2—2023,DB45/T 2756.2—2023 橘小实蝇防控技术规程 第2部分：芒果 6.2 表1（套袋）,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0039,S005,DB53/T 1275—2024,DB53/T 1275-2024 芒果种质资源圃建设及管理技术规程 5.5,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0040,S005,DB53/T 1275—2024,DB53/T 1275-2024 芒果种质资源圃建设及管理技术规程 7.2,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0041,S005,DB53/T 1275—2024,DB53/T 1275-2024 芒果种质资源圃建设及管理技术规程 6.2.2,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0042,S005,DB53/T 1275—2024,DB53/T 1275-2024 芒果种质资源圃建设及管理技术规程 附录A 表A.1 种质类型栏,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0043,S005,DB53/T 1275—2024,DB53/T 1275—2024 芒果种质资源圃建设及管理技术规程 4.1.1,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0044,S005,DB53/T 1275—2024,DB53/T 1275—2024 芒果种质资源圃建设及管理技术规程 4.1.2,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0045,S005,DB53/T 1275—2024,DB53/T 1275—2024 芒果种质资源圃建设及管理技术规程 4.1.3,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0046,S005,DB53/T 1275—2024,DB53/T 1275—2024 芒果种质资源圃建设及管理技术规程 4.2.1,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0047,S005,DB53/T 1275—2024,DB53/T 1275—2024 芒果种质资源圃建设及管理技术规程 4.3.2,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0048,S005,DB53/T 1275—2024,DB53/T 1275—2024 芒果种质资源圃建设及管理技术规程 5.2、5.4,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0049,S006,DB46/T 655—2024,DB46/T 655—2024 芒果花期高温热害等级 4 表1,OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0050,S006,DB46/T 655—2024,DB46/T 655—2024 芒果花期高温热害等级 5.2.1 式(3),OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0051,S006,DB46/T 655—2024,DB46/T 655—2024 芒果花期高温热害等级 4 表1、5.2.2 表2,OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0052,S006,DB46/T 655—2024,DB46/T 655—2024 芒果花期高温热害等级 6 式(5),OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0053,S007,DB5307/T 12.1—2019,DB5307/T 12.1—2019 晚熟芒果 第1部分：栽培管理 1,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0054,S007,DB5307/T 12.1—2019,DB5307/T 12.1—2019 晚熟芒果 第1部分：栽培管理 2.4.1,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0055,S007,DB5307/T 12.1—2019,DB5307/T 12.1—2019 晚熟芒果 第1部分：栽培管理 4.1.1、4.1.2,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0056,S007,DB5307/T 12.1—2019,DB5307/T 12.1—2019 晚熟芒果 第1部分：栽培管理 5.2.1,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0057,S007,DB5307/T 12.1—2019,DB5307/T 12.1—2019 晚熟芒果 第1部分：栽培管理 6.1.3,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0058,S007,DB5307/T 12.2—2019,DB5307/T 12.2—2019 晚熟芒果 第2部分：病害防治方法 4.8.4、4.8.7,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0059,S007,DB5307/T 12.2—2019,DB5307/T 12.2—2019 晚熟芒果 第2部分：病害防治方法 附录A A.2.1.2,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0060,S007,DB5307/T 12.3—2019,DB5307/T 12.3—2019 晚熟芒果 第3部分：虫害防治方法 3.2.1,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0061,S008,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 5.1,OP7_PRESERVED_PROC,Dried/Preserved Mango Processing*,芒果干/果脯加工*
+I0062,S008,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 4.1,OP7_PRESERVED_PROC,Dried/Preserved Mango Processing*,芒果干/果脯加工*
+I0063,S008,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 5.2.1、5.2.5,OP7_PRESERVED_PROC,Dried/Preserved Mango Processing*,芒果干/果脯加工*
+I0064,S008,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 5.2.8,OP7_PRESERVED_PROC,Dried/Preserved Mango Processing*,芒果干/果脯加工*
+I0065,S008,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 5.2.9,OP7_PRESERVED_PROC,Dried/Preserved Mango Processing*,芒果干/果脯加工*
+I0066,S008,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 5.2.10,OP7_PRESERVED_PROC,Dried/Preserved Mango Processing*,芒果干/果脯加工*
+I0067,S008,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 8.1,OP7_PRESERVED_PROC,Dried/Preserved Mango Processing*,芒果干/果脯加工*
+I0068,S008,DB45/T 1980—2019,DB45/T 1980-2019 芒果果脯加工技术规程 8.2,OP7_PRESERVED_PROC,Dried/Preserved Mango Processing*,芒果干/果脯加工*
+I0069,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 5.2.1,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0070,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 5.3.1,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0071,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 5.4.1,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0072,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 6.3,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0073,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 6.1,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0074,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 7.1,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0075,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 7.3.2.3—7.3.2.4,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0076,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 4.1,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0077,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 4.2.1.1,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0078,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 5.3.2,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0079,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 5.5,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0080,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 7.2.3,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0081,S009,DB46/T 176—2009,DB46/T 176-2009 芒果产期调节技术规程 9.2.5、9.4,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0082,S010,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）一、2 覆盖,OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0083,S010,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）二、4 受害树的处理,OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0084,S010,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）二、4 表1,OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0085,S010,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）五、1 严格选地址,OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0086,S010,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）一、1 叶面喷肥（药）保护,OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0087,S010,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）四、(二),OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0088,S010,芒果树防寒抗冻减损技术手册,攀枝花市农林科学研究院《芒果树防寒抗冻减损技术手册》（2021）五、3,OP5_AGROMETEOROLOGY,Agrometeorological & Freeze Hazards,农业气象灾害与防寒
+I0089,S011,GB/T 36856—2018,GB/T 36856—2018 芒果苗木产地检疫规程 4.2,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0090,S011,GB/T 36856—2018,GB/T 36856—2018 芒果苗木产地检疫规程 6.1.1,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0091,S011,GB/T 36856—2018,GB/T 36856—2018 芒果苗木产地检疫规程 8.1、附录E 表E.1,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0092,S011,GB/T 36856—2018,GB/T 36856—2018 芒果苗木产地检疫规程 9,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0093,S011,GB/T 36856—2018,GB/T 36856—2018 芒果苗木产地检疫规程 附录B B.2.2,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0094,S011,GB/T 36856—2018,GB/T 36856—2018 芒果苗木产地检疫规程 附录B B.4.4,OP6_NURSERY_QUARANTINE,"Nursery, Germplasm & Quarantine",种苗繁育与植物检疫
+I0095,S012,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 5.1、5.2、5.3,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0096,S012,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 6.1.2,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0097,S012,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 6.2,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0098,S012,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 6.3.2,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0099,S012,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 6.3.3,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0100,S012,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 6.3.4.2,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0101,S012,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 7.3,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0102,S012,T/CSTC 0009—2024,T/CSTC 0009—2024 芒果园生草覆盖技术规程 附录A 表A.1,OP1_WATER_FERT_SOIL,"Water, Fertilizer & Soil-Sod Mgmt",水肥与土壤生草管理
+I0103,S013,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 4、附录A,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0104,S013,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 5.4.2,OP2_CANOPY_FLOWER_FRUIT,"Canopy, Flowering & Fruit Regulation",花果调控与整形产期管理
+I0105,S013,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 6.3 表1,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0106,S013,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 6.4.1—6.4.3,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0107,S013,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 6.5 表2、附录B B.3,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0108,S013,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 8.2、8.4,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0109,S013,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 6.5 表2,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0110,S013,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 9.1,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0111,S013,DB4408/T 4—2023,DB4408/T 4—2023 地理标志产品 覃斗芒果 8.1,OP3_GRADING_QUALITY,Fruit Grading & Lot Quality Inspection,果品分级与采后质检
+I0112,S014,DB46/T 699—2025,DB46/T 699-2025 芒果蓟马绿色防控技术规程 附录D 表D.1,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0113,S014,DB46/T 699—2025,DB46/T 699-2025 芒果蓟马绿色防控技术规程 7.2、7.4.1,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0114,S014,DB46/T 699—2025,DB46/T 699—2025 芒果蓟马绿色防控技术规程 附录C 图C.1,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0115,S014,DB46/T 699—2025,DB46/T 699—2025 芒果蓟马绿色防控技术规程 附录A 表A.1,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0116,S014,DB46/T 699—2025,DB46/T 699—2025 芒果蓟马绿色防控技术规程 8 防控档案,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0117,S014,DB46/T 699—2025,DB46/T 699—2025 芒果蓟马绿色防控技术规程 附录B B.1,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0118,S014,DB46/T 699—2025,DB46/T 699—2025 芒果蓟马绿色防控技术规程 7.2、附录B B.1,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0119,S015,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 3.1.1、3.2.2,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0120,S015,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 3.3.2,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0121,S015,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 4.2.1,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0122,S015,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 4.2.1,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0123,S015,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 4.2.1,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0124,S015,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 4.2.2,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0125,S015,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 4.2.3,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全
+I0126,S015,GB/T 17980.98—2004,GB/T 17980.98—2004 杀菌剂防治杧果炭疽病药效试验准则 4.3,OP4_PLANT_PROTECTION,Plant Protection & Pesticide Safety,植保与施药安全

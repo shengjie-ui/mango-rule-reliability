@@ -38,3 +38,12 @@ No third-party standard PDFs or model weights are distributed. The MIT code/data
 - `extended_results/task04_v31_positive_chat_closedbook_summary.json` & `replay_task04_v31.py`: Complete summary metrics, zero-overlap `TA-184` (9 external standards) & `dev-24` (5 held-out standards) provenance manifest, Epoch 1–3 early-stopping trajectories, and offline CPU verifier.
 - `extended_results/task04_v31_formal_agronomy_and_G15_stats.json`: Full 126-item locked formal parseable agronomic error census (`4,450 / 21,288 = 20.90%`) and finite-cluster `G = 15` BCa, Cluster-*t*, Wilcoxon, and non-superiority/TOST tables.
 - Updated `assets/fig0_graphical_abstract.png` (`v3.1`), `extended_results/figures/Fig1_architecture_v31.png`, and `extended_results/figures/FigS1_benchmark_training_v31.png`.
+
+---
+
+## Additions in `v4.6.0` (2-Shot Few-Shot Baseline, 2-Seed Early-Stopping Parity, Isolated VRAM & 7-Operation Reclassification)
+
+- `extended_results/task05_v32_2shot_seedparity_vram_ops_scored.jsonl.gz` & `task05_v32_2shot_seedparity_vram_ops_summary.json`: De-identified per-run records for **1,206** additional RTX 4060 deterministic `T = 0` runs (`1,134` formal 126-item runs + `72` 24-item isolated-dev runs; cumulative archive: **191,088** formal/control runs + **504** isolated-dev early-stopping runs), plus isolated-subprocess peak allocated VRAM profiles, Table 7 `G = 15` cluster 95% CIs & saturation TOST equivalence, and cross-corpus `A_700` 4-gram Jaccard bounds (`max = 0.1902`).
+- `metadata/benchmark_126_agronomic_operations.csv`: Complete clause-level reclassification of all `N = 126` formal items (`I0001–I0126`) across the seven actual mango agronomic operations (`28, 25, 19, 16, 15, 15, 8`).
+- `extended_results/replay_task05_v32.py`: Offline pure-CPU verifier (`python -B extended_results/replay_task05_v32.py`).
+- Updated `assets/fig0_graphical_abstract.png` (`v3.2`) and `extended_results/figures/Fig{1,4,S1,S2}_*_v32.png`.

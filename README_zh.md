@@ -7,7 +7,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements-replay.txt)
-[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-189%2C954-orange.svg)](#关键发现)
+[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-191%2C088-orange.svg)](#关键发现)
 [![Human Blind Review](https://img.shields.io/badge/Human%20Review-600%20Annotations%20(%CE%BA%3D0.84)-purple.svg)](#人工盲审信度)
 [![Replay](https://img.shields.io/badge/CPU%20Replay-Zero%20GPU%20Required-brightgreen.svg)](#快速开始零-gpu-复算)
 
@@ -179,3 +179,10 @@ mango-rule-reliability/
 
 - 新增 **`extended_results/task04_v31_*`**（1,890 条 126 题正式集 + 432 条独立开发集早停 `T = 0` 记录；全归档累计 **189,954** 条受控运行）：含闭卷隐藏条文对照、三模型任务与格式对齐正向对照（`TA-184`，9 份零重叠外部标准 + Epoch 1–3 早停）、`4B/2B` 原生对话模板 `A_700 2e-4` 对照、126 题正式集农艺错判普查及 `G = 15` BCa/Cluster-*t*/Wilcoxon 稳健性表。
 - 纯 CPU 离线复核：`python -B extended_results/replay_task04_v31.py`。
+
+---
+
+## `v4.6.0` 更新说明
+
+- 新增 **`extended_results/task05_v32_*`**（1,134 条 126 题正式集 + 72 条独立开发集早停 `T = 0` 记录；全归档累计 **191,088** 条正式/对照运行 + **504** 条开发早停运行）：含三模型零训练 `2-shot` 正反事实示例基线、`Qwen3.5-2B` 原生对话模板双种子 `{102, 2026}` Epoch 1–3 完整早停对称数据、独立子进程显存峰值重测、126 题按 7 类实际农事操作逐题重归类（`metadata/benchmark_126_agronomic_operations.csv`）、Table 7 `G = 15` 簇置信区间与高基线饱和等效检验，以及 `A_700` 跨语料 4-gram Jaccard 相似度上限。
+- 纯 CPU 离线复核：`python -B extended_results/replay_task05_v32.py`。

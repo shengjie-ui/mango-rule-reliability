@@ -7,7 +7,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements-replay.txt)
-[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-189%2C954-orange.svg)](#key-findings)
+[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-191%2C088-orange.svg)](#key-findings)
 [![Human Blind Review](https://img.shields.io/badge/Human%20Review-600%20Annotations%20(%CE%BA%3D0.84)-purple.svg)](#human-blind-review-reliability)
 [![Replay](https://img.shields.io/badge/CPU%20Replay-Zero%20GPU%20Required-brightgreen.svg)](#quick-start-zero-gpu-replay)
 
@@ -184,3 +184,10 @@ Starting in **v4.3.0**, all extended tables, supplementary control summaries (`T
 
 - Added **`extended_results/task04_v31_*`** (1,890 formal + 432 isolated-dev `T = 0` runs on RTX 4060; cumulative formal/control archive: **189,954** runs): Closed-Book clause-withheld controls, 3-model Task- & Format-Aligned Positive Control (`TA-184`, 9 zero-overlap standards, Epoch 1–3 early stopping), 4B/2B native chat-template `A_700` `2e-4` controls, formal 126-item agronomic error census, and `G = 15` BCa/cluster-*t*/Wilcoxon robustness.
 - Verify offline with `python -B extended_results/replay_task04_v31.py`.
+
+---
+
+## What's New in `v4.6.0`
+
+- Added **`extended_results/task05_v32_*`** (1,134 formal + 72 isolated-dev `T = 0` runs; cumulative archive: **191,088** formal/control runs + **504** dev early-stopping runs): zero-training 2-shot baseline (`MiniCPM3-4B`, `Qwen3.5-2B`, `Qwen3.5-4B`), complete 2-seed `{102, 2026}` Epoch 1–3 early-stopping parity on `Qwen3.5-2B` `A_700` `chat_template`, isolated-subprocess peak VRAM profiles, 7-operation clause-level reclassification (`metadata/benchmark_126_agronomic_operations.csv`), Table 7 `G = 15` 95% CIs & saturation TOST, and `A_700` 4-gram Jaccard bounds.
+- Verify offline with `python -B extended_results/replay_task05_v32.py`.
