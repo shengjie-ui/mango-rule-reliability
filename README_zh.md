@@ -7,7 +7,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements-replay.txt)
-[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-191%2C718-orange.svg)](#关键发现)
+[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-193%2C734-orange.svg)](#关键发现)
 [![Human Blind Review](https://img.shields.io/badge/Human%20Review-600%20Annotations%20(%CE%BA%3D0.84)-purple.svg)](#人工盲审信度)
 [![Replay](https://img.shields.io/badge/CPU%20Replay-Zero%20GPU%20Required-brightgreen.svg)](#快速开始零-gpu-复算)
 
@@ -193,3 +193,10 @@ mango-rule-reliability/
 
 - 新增 **`extended_results/task06_v33_*`**（630 条 126 题正式集 + 216 条独立开发集早停 `T = 0` 记录；全归档累计 **191,718** 条正式/对照运行 + **720** 条开发早停运行）：补齐三模型 `TA-184` 正向对照第二随机种子（`seed2026`）完整双种子 `{102, 2026}` 对称评估及 `TA-184 vs. 2-shot` 15 簇配对显著性检验、新增输入完全一致的 `S2`（完整解掩 `\n答案：` 全部 3 个词元）跨规模消融对照、两步解耦阶段 1–2 判定一致性（`L3`）核查及全部标准现行有效性标注。
 - 纯 CPU 离线复核：`python -B extended_results/replay_task06_v33.py`。
+
+---
+
+## `v4.8.0` 更新说明
+
+- 新增 **`extended_results/task07_v34_*`**（2,016 条 126 题正式集 + 216 条独立开发集早停 `T = 0` 记录；全归档累计 **193,734** 条正式/对照运行 + **936** 条开发早停运行［覆盖全部 12 条微调轨迹 + 3 基座］）：补齐 `MiniCPM3-4B`（`s102`、`s2026`）与 `Qwen3.5-4B`（`s2026`）的第 2 步原生 `chat_template` `A_700` + `dev-24` 早停轨迹，实现第 2 步与第 3 步完全对称的 **3 模型 × 2 随机种子 `{102, 2026}`** 矩阵。
+- 纯 CPU 离线复核：`python -B extended_results/replay_task07_v34.py`。

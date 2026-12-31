@@ -55,3 +55,11 @@ No third-party standard PDFs or model weights are distributed. The MIT code/data
 - `extended_results/task06_v33_ta184_seed2026_and_s2_unmasked_scored.jsonl.gz` & `task06_v33_ta184_seed2026_and_s2_unmasked_summary.json`: De-identified per-run records for **846** additional RTX 4060 deterministic `T = 0` runs (`630` formal 126-item runs + `216` 24-item isolated-dev runs; cumulative archive: **191,718** formal/control runs + **720** isolated-dev early-stopping runs across all 9 fine-tuned trajectories + 3 Base), paired `G = 15` `2-seed TA-184 vs. 2-shot` significance tests, Stage 1–2 `L3` verdict consistency audit, weighted Hoeffding (1963, Theorem 2) proof metadata, and official Dec-2026 standard validity status.
 - `extended_results/replay_task06_v33.py`: Offline pure-CPU verifier (`python -B extended_results/replay_task06_v33.py`).
 - Updated `metadata/benchmark_126_agronomic_operations.csv` (adding Dec-2026 validity status and `OP4` commercial orchard IPM vs. `GB/T 17980.98` trial sub-roles), `assets/fig0_graphical_abstract.png` (`v3.3`), and `extended_results/figures/Fig{1,4,S1,S2}_*_v33.png`.
+
+---
+
+## Additions in `v4.8.0` (Complete `3-Model × 2-Seed` Step-2 Native Chat-Template Symmetry Suite)
+
+- `extended_results/task07_v34_step2_chat_symmetry_scored.jsonl.gz` & `task07_v34_step2_chat_symmetry_summary.json`: De-identified per-run records for **2,232** additional RTX 4060 deterministic `T = 0` runs (`2,016` formal 126-item runs + `216` 24-item isolated-dev runs; cumulative archive: **193,734** formal/control runs + **936** isolated-dev early-stopping runs across all 12 fine-tuned trajectories + 3 Base), completing symmetric two-seed `{102, 2026}` native `chat_template` `A_700` early-stopping evaluation across `Qwen3.5-4B`, `Qwen3.5-2B`, and `MiniCPM3-4B`.
+- `extended_results/replay_task07_v34.py`: Offline pure-CPU verifier (`python -B extended_results/replay_task07_v34.py`).
+- Updated `assets/fig0_graphical_abstract.png` (`v3.4`) and `extended_results/figures/Fig{1,4,S1,S2}_*_v34.png`.

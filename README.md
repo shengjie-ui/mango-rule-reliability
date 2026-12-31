@@ -7,7 +7,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](requirements-replay.txt)
-[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-191%2C718-orange.svg)](#key-findings)
+[![Formal Runs](https://img.shields.io/badge/Formal%20Runs-193%2C734-orange.svg)](#key-findings)
 [![Human Blind Review](https://img.shields.io/badge/Human%20Review-600%20Annotations%20(%CE%BA%3D0.84)-purple.svg)](#human-blind-review-reliability)
 [![Replay](https://img.shields.io/badge/CPU%20Replay-Zero%20GPU%20Required-brightgreen.svg)](#quick-start-zero-gpu-replay)
 
@@ -198,3 +198,10 @@ Starting in **v4.3.0**, all extended tables, supplementary control summaries (`T
 
 - Added **`extended_results/task06_v33_*`** (630 formal + 216 isolated-dev `T = 0` runs; cumulative archive: **191,718** formal/control runs + **720** dev early-stopping runs): complete two-seed `{102, 2026}` `TA-184` positive-control parity across `Qwen3.5-2B`, `MiniCPM3-4B`, and `Qwen3.5-4B`, input-identical `S2` full 3-token `\n答案：` unmasking ablation on `Qwen3.5-4B` and `Qwen3.5-2B`, paired `2-seed TA-184 vs. 2-shot` 15-cluster tests, Stage 1–2 `L3` consistency audit, and official Dec-2026 standard validity annotations.
 - Verify offline with `python -B extended_results/replay_task06_v33.py`.
+
+---
+
+## What's New in `v4.8.0`
+
+- Added **`extended_results/task07_v34_*`** (2,016 formal + 216 isolated-dev `T = 0` runs; cumulative archive: **193,734** formal/control runs + **936** dev early-stopping runs across all 12 fine-tuned trajectories): completes full **3-model × 2-seed `{102, 2026}`** symmetry on Step 2 (native `chat_template` `A_700` + `dev-24` early stopping) across `Qwen3.5-4B`, `Qwen3.5-2B`, and cross-family `MiniCPM3-4B`.
+- Verify offline with `python -B extended_results/replay_task07_v34.py`.

@@ -1,4 +1,4 @@
-# Extended Results Archive (v4.7.0)
+# Extended Results Archive (v4.8.0)
 
 To keep the main manuscript concise and focused (*Agriculture*, MDPI), detailed auxiliary tables, supplementary control breakdowns, exploratory diagnostics, and retired figures are permanently archived here under Zenodo Concept DOI [`10.5281/zenodo.25553920`](https://doi.org/10.5281/zenodo.25553920) rather than submitted as a separate Supplementary Materials Word document.
 
@@ -12,6 +12,7 @@ To keep the main manuscript concise and focused (*Agriculture*, MDPI), detailed 
 | **Task #04 Closed-Book, Positive Control (TA-184) & Early-Stopping Ladder** (1,890 formal + 432 dev runs) | [`task04_v31_positive_chat_closedbook_summary.json`](task04_v31_positive_chat_closedbook_summary.json), [`task04_v31_formal_agronomy_and_G15_stats.json`](task04_v31_formal_agronomy_and_G15_stats.json) | Closed-book controls, 3-model zero-overlap task- & format-aligned positive control (`TA-184`), Epoch 1–3 early stopping, 4B/2B native chat-template `A_700` `2e-4`, and `G=15` BCa/cluster-*t*/Wilcoxon stats |
 | **Task #05 2-Shot Baseline, 2-Seed Early-Stop Parity, Clean VRAM & 7-Operation Reclassification** (1,134 formal + 72 dev runs) | [`task05_v32_2shot_seedparity_vram_ops_summary.json`](task05_v32_2shot_seedparity_vram_ops_summary.json) | 2-shot few-shot baseline (`TA-1505-01_A/B`), `Qwen3.5-2B` `seed102` Ep 1–3 early stopping, clean isolated-process VRAM, 7 clause-level operations, Table 7 `G=15` 95% CIs & saturation TOST |
 | **Task #06 2-Seed TA-184 Positive-Control Parity & S2 Full-Delimiter Unmasking** (630 formal + 216 dev runs) | [`task06_v33_ta184_seed2026_and_s2_unmasked_summary.json`](task06_v33_ta184_seed2026_and_s2_unmasked_summary.json) | `TA-184` second seed (`seed2026`, Ep 1–3 early stop + formal-126 across 3 models), input-identical `S2` (`\n答案：` all 3 tokens unmasked) on 4B & 2B, paired `TA-184 - 2-shot` CIs/p-values, Stage 1–2 `L3` consistency audit |
+| **Task #07 Complete 3-Model x 2-Seed Step-2 Chat-Template Symmetry** (2,016 formal + 216 dev runs) | [`task07_v34_step2_chat_symmetry_summary.json`](task07_v34_step2_chat_symmetry_summary.json) | Native `chat_template` `A_700` + `dev-24` early stopping on `MiniCPM3-4B` (`s102`, `s2026`) & `Qwen3.5-4B` (`s2026`), completing full `3 models x 2 seeds` symmetry across all 12 fine-tuned trajectories (`936` dev runs) |
 | **Extended Tables & Exploratory Diagnostics** | [`extended_tables_and_diagnostics.md`](extended_tables_and_diagnostics.md) | 19-standard breakdown, dev-set P1–P6 error modes, 4B/2B S0–S1 transition matrices, external premise probes, and dev calibration scorecard |
 | **126-Item Redacted Metadata Index** | [`../metadata/benchmark_126_redacted_index.csv`](../metadata/benchmark_126_redacted_index.csv) | All 126 formal items with standard ID, clause, exact PDF page, topic, tier, and polarity |
 | **A_700 27-Source Inventory & QC Protocol** | [`../metadata/A700_27_sources_and_protocol.md`](../metadata/A700_27_sources_and_protocol.md) | Complete 27-document classification table and anti-contamination protocol |
@@ -33,3 +34,5 @@ To keep the main manuscript concise and focused (*Agriculture*, MDPI), detailed 
 - [`replay_task05_v32.py`](replay_task05_v32.py): offline CPU verifier (`python -B extended_results/replay_task05_v32.py`).
 - [`task06_v33_ta184_seed2026_and_s2_unmasked_scored.jsonl.gz`](task06_v33_ta184_seed2026_and_s2_unmasked_scored.jsonl.gz): all **846** de-identified scored rows for Task #06 (`630` formal + `216` isolated-dev).
 - [`replay_task06_v33.py`](replay_task06_v33.py): offline CPU verifier (`python -B extended_results/replay_task06_v33.py`).
+- [`task07_v34_step2_chat_symmetry_scored.jsonl.gz`](task07_v34_step2_chat_symmetry_scored.jsonl.gz): all **2,232** de-identified scored rows for Task #07 (`2,016` formal + `216` isolated-dev).
+- [`replay_task07_v34.py`](replay_task07_v34.py): offline CPU verifier (`python -B extended_results/replay_task07_v34.py`).
